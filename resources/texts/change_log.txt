@@ -1,3 +1,203 @@
+[5.14.1]
+
+* New features and improvements:
+- Add a checkbox to easily disable the model checker
+
+* Bug fixes:
+- Fixed a security vulnerability where opening a specially crafted file from an untrusted source could cause code to run on your computer without your knowledge. This affects all Cura versions up to and including 5.14.0.
+- Fixed a UI layout issue where the action buttons to install a missing plugin were hidden, when loading a project file
+
+[5.14]
+
+* New features and improvements:
+- Paint-on-Support: Define custom support areas manually by painting regions to enforce, avoid, or auto-generate supports using an interactive overhang angle slider
+- Paint Surface: Select entire contiguous faces or curved features in a single click to apply paint on support, contributed by @wawanbreton and @HellAholic
+- Draw straight lines for paint on support using Shift and Shift + Ctrl shortcuts, contributed by @wawanbreton
+- Easily spot unsupported areas with distinct line-type colors for overhangs and bridges in the layer preview window.
+- Updated the skin strategy so that small roof and floor areas are printed in a unified way, reducing surface fragmentation and unnecessary travel moves.
+- Enable support reminder for models with severe overhangs without supports enabled
+- Pop-up dialogs are now created dynamically, improving boot times and reducing memory usage
+- Start and end G-code template formulas, along with end-of-print variable replacements (like total print time), are now processed directly within CuraEngine, contributed by @wawanbreton
+- Start and end G-code templates now support substring matching and list syntax (e.g., material_type in &#91;'TPU', 'TPU 95A'&#93;).
+- Generated G-code files now list active CuraEngine plugins in their metadata headers.
+- Upgraded our underlying UI framework from Qt 6.6 to Qt 6.10, resulting in a number of smaller changes like a new top bar for macOS
+- This version of Cura comes with a build for Windows on ARM, to help users with laptops who have a processor based on ARM architecture. If you have a Mac with ARM, those builds have been available for a while now.
+- Fix symbol encoding across all post-processing scripts, contributed by @GregValiant, resolves https://github.com/Ultimaker/Cura/issues/21624
+- Navigate the settings panel more easily with a tabbed organization layout, based on the Tabbed Settings plugin by @fieldofview and contributed by @HellAholic
+- Added an option to the right-click menu when a single model is selected to show the location of the file containing the model on the disk. Does not work for grouped models, for multi-selection, or copied meshes; contributed by @HellAholic
+- Added an option to define a default save and load location. This overrides Cura's default behavior of opening the last-used save/load location. It can be toggled on or off in Preferences, contributed by @HellAholic
+- Overhauled and stabilized the PauseAtHeight.py Post-processing script, contributed by @GregValiant and @HellAholic
+- Added a feature to define different preferred materials and extruders for multi-tool printers. The preferred entries in the definition file now accept a list in addition to the previous single-entry string.
+- Support settings are now always visible, as supports can be painted directly on the model
+
+* New Settings:
+- Inner Wall Inset: Defines an intentional offset or gap between the outer wall and the outermost inner wall and helps reduce infill artifacts protruding through the walls
+- Branch Smoothing Layers: Will smooth the tree support branches and makes it harder for them to fall over
+- Support Wall Thickness: is a more fine-grained version of Number of Support Walls and will increase the number of walls to surround the support infill
+- Support wall settings help tree support walls to transition gradually in wall thickness to avoid weak points: Support Enlarged Wall Thickness, Support Wall Unenlarged Bottom Layers, Support Wall Unenlarged Top Layers, Support Wall Smooth Layer Width:
+- Support base settings to improve the sturdiness of tree support bases and improve adhesion, like: Enable Inner Support Base, Support Inner Brim Width, Support Inner Brim Line Count,  Enable Outer Support Base, Support Base Height, Support Inside Base Height, Support Outside Base Height, Support Base Width, Support Base Inside Width, Support Base Outside Width, Support Base Slope, Support Inside Base Slope, Support Outside Base Slope
+- Minimum Infill Line Length allows filtering of small infill islands. This filters based on the total length of the infill area (island). Currently set to 0 (disabled) but should be 4x to 10x nozzle width as a base value to filter out any infill area that is super small.
+- Wall Line Count Skin: Replaces Skin Outline Count to streamline boundary line configuration for skin layers.
+- Maximum Bridge Deviation: Explicitly controls the maximum radial deviation (from a straight line) that bridging lines may have without encountering another anchoring point.
+
+* Bug fixes:
+- Wall overhang speed and Wall seam placement overhang filter are now support-independent; addition/removal of support does not change the behavior.
+- Fixed generic slice crashes triggered by non-manifold or complex geometries, meaning you no longer need to reposition models to get them to slice.
+- The Z position of grouped models in 3mf will be applied with the bounding box of the group; previously it was ignored. So if the group is sunk into the build plate slightly, previously we would place the group on top of the build plate, and now we respect the position in 3mf for the group.
+- Improved the structure of the application to better handle the 3mf files when loading and saving.
+- Ensured Infill skin support and bridging fan speeds respect the global Enable Print Cooling toggle.
+- Fixed Infill skin support so it correctly adheres to user-defined Infill Overlap Percentage values, and fixed smart skipping in regions with multi-layer Infill.
+- Fixed extruder assignment calculations for bottom skin and flooring layers.
+- With the move of the gcode start/end variable replacement to engine, we now have accurate data available to indicate the correct initial extruder even when it's not specifically overridden on the front end
+- Support brim minimum hole area should be visible when there is support brim enabled in addition to either support being enabled or a support mesh being present. With the previous support_brim_enable condition in isolation, the setting would be visible when no support is generated, or no support mesh is present.
+- The Initial Layer Temperature now applies correctly for the ZigZag pattern; previously, it would discard the temperature as the command would be executed at the beginning of the ZigZag pattern in layer 0. Now it fires at the expected moment (Same as Line pattern) at the end of Layer 0, before the start of Layer 1, contributed by @HellAholic
+- Fixed a bug where Enable Bridge Settings could not be configured per-mesh.
+- Fixed the simulation layer slider ignoring arrow key inputs on high-layer-count prints.
+- Ensured pending text and setting edits are committed automatically before closing dialogs.
+- Fixed missing build plate grids and backplate images during initialization.
+- Ensured the Open Project dialog behaves as a modal child of the main Cura window, and fixed dialog window centering under Linux (Qt 6.10).
+- Settings that rely on automatic defaults now explicitly display "Auto" instead of "-1".
+- Added a tooltip for the post-processing script indicator
+
+* Bugs resolved since the Beta release
+
+- Enforced maximum acceleration of the long Z travel when moving up and down between multiple one-at-a-time objects in the Cheetah G-code flavor
+- Prevented tree support from being printed twice in the same spot in some specific cases
+- Fixed a bug with the Material Export saving flow for macOS
+- Made sure the windows for Linux users pop up in the center of the screen
+- Fixed the line breaks and truncation for a number of windows in languages other than English
+- Restored some translation in menu options
+- Fixed some exceptions where overhang settings were not applied correctly
+- Resolved an issue where the support base was not applied correctly and would result in a missing support first layer
+
+* Printer definitions, profiles and materials:
+- Generic Definitions: Cleaned up the fdmprinter base definition by fixing initial bottom layer formula calculations and simplifying division expressions. Provided sensible fallback parameters for skin support when bridging settings are disabled.
+- UltiMaker Factor 4+: Tuned default print profiles to deliver better overhang surface quality, optimized bridging, hidden Z-seam alignment, and higher tree support stability.
+- UltiMaker Factor 4 and 4+: Improved the Z distance for some material+support combinations  
+- UltiMaker S3 & S5: Resolved circular speed formula dependencies in profiles.
+- UltiMaker S8: Corrected a typo in the gradual_flow_enabled parameter.
+- MakerBot Sketch Sprint: Fixed top surface expansion edge cases to improve top layer finish.
+- Elegoo Neptune 3 Pro: Fixed acceleration limits, retraction combing, and end G-code routines, contributed by @jeff-dagenais
+- Anycubic K3 (ACE Pro): Removed hardcoded T0 extruder references from the start G-code, contributed by @SamBkamp
+
+[5.13]
+
+* New features and improvements:
+- Added the new UltiMaker Factor 4+ printer, including profiles
+- Added option to specify file association during the installation of Cura for windows, contributed by @hellAholic
+
+* New Settings:
+- Introduced Infill Start/End Preference settings that give control over the starting location of infill
+- Added Support Infill option "Lightning", and in addition the following supporting settings: Support Lightning Angle, Support Lightning Overhang Angle, Support Lightning Prune Angle, and Support Lightning Straightening Angle, which together allow you to add and control lightning infill generated for support structures
+- The Support Infill Line Multiplier has been introduced to increase the quantity of infill lines. When an even number of lines is specified through this setting and paired with lightning support, it produces a single extrusion line for each island
+- Introduced Minimum Hole Area in Brim Support, which filters out small holes in the support brim, resulting in a more consistent brim
+- Added Temperature Delta Top Surface, which allows you to print top surfaces at a different temperature
+- Added more options to Retract Before Outer Wall to give more control over retraction behavior when traveling to the outer wall
+- Added Initial Layer Wall Ordering which gives control over the order in which the walls are printed for the initial layer, contributed by @hellAholic
+
+* Bug fixes:
+- Support blockers now function correctly even when assigned to a disabled extruder; they no longer cause slicing conflicts and continue to effectively block support
+- Fixed an issue where thin support structures would be generated within tree support
+- Fixed an issue where the tree support interface layer would be missing
+- Randomized infill now also works for infill skin support
+- Fixed an issue where Keep or Discard profile user preference would be ignored
+- Overhanging wall speed was previously applied too aggressively, resulting in extremely slow printing in overhanging areas
+- Travel speed was applied to layer switches, resulting in high-speed Z-travels
+- Fixed an issue where certain 3MF files would incorrectly load with an invalid setting configuration
+- Fixed an issue where certain setting combinations would skip parts of the skin and walls sections
+- Resolved an issue where slicing would fail when both Raft build plate adhesion and Support Lightning Infill were enabled
+- Fixed an issue where overhang speed would be applied inconsistently when both Split Infill and Overhang Speed settings were enabled
+- Fixed an issue where the profile has changes notification would overlap with UI elements
+- Fixed an issue where certain setting configurations would cause a large amount of small line segments to be generated for the prime tower
+- Fixed an issue where clicking the "Sign in to Digital Factory" button twice would fail to log in
+
+* Printer definitions, profiles and materials:
+- Updated high-speed S-Line profiles to improve tree support strength and improved seam behavior by ending infill close to the seam and traveling to the seam unretracted
+- Improved material detection for Method line printers to automatically select support material for the raft interface
+- Automatically disable Infill Skin Support if Gradual Infill Steps is enabled, since these are conflicting settings, contributed by @hellAholic
+
+[5.12]
+
+* New features and improvements:
+- Bridging behavior over rectangular empty spaces and infill are now placed in a smarter way. The bridge lines are now anchored to layers below where possible. Bridge lines can now also be interlaced for improved quality.
+- Updated combing behavior for thin parts so it doesn't ooze over the walls by updating the behavior for Inside Travel Avoid Distance
+- Added a warning in the preview if the reason you are not seeing your model is that the extruder is unchecked
+- Self-intersecting infills like Grid, Triangular, and Cubic are hidden for some printers in recommended mode because they introduce artifacts at high speeds. They are still available in Custom mode
+- Settings for disabled extruders are now visually dimmed to make it clearer that they’re inactive
+- Added height of the layer in preview mode in mm in addition to the layer number, contributed by @HellAholic
+- Added a pop-up to help with using the Select Face mode when rotating a model, contributed by @HellAholic
+- Improved the reliability and maintainability of the Cura UI and Post Processing plugin, contributed by @HellAholic
+- Added a new button under the Help dropdown to quickly open the log files, contributed by @HellAholic
+- Updated the Filament Change script of the Post Processing plugin to support multiline Gcode Before and Gcode After, contributed by @Hobbe and @GregValiant
+- Updated the Z-Hop on Travel Post Processing script to include an option for Support Interface Only, contributed by @GregValiant
+- Updated the Post Processing plugin with a bigger text area in the UI to allow for easier editing of multiple lines of Gcode, contributed by @HellAholic
+- Updated the Advanced Cooling Fan Control Post Processing plugin to add an Enable and Fan Jump Start setting, contributed by @GregValiant
+- Updated the Display Info on LCD Post Processing plugin to reflect Filament Cost and allow for the adjustment of the Cura estimated time, contributed by @GregValiant
+- Updated the Purge Lines and Unload Post Processing plugin so the CUSTOM addition in the Gcode doesn't trigger an error, contributed by @GregValiant
+
+* New Settings:
+- Introduced Honeycomb and Octagon infill types that are fast and do not self-intersect, reducing ringing at high speeds
+- Introduced Infill Start/End Move Inwards Length settings that add an extra line at the beginning and the end of your infill to prime the infill and prevent blobs on the outside wall
+- Introduced Infill Skin Support to consolidate and replace Extra Infill Lines to Support Skin, Skin Edge Support Layer, and Bridging Over Infill Settings.
+- Introduced a Middle option to the Z Seam Positions, contributed by @GregValiant @HellAholic 
+- Introduced a Print Estimation Factor to the Printer Settings that allows you to adjust the predicted printing time when you notice it deviates consistently from reality, contributed by @HellAholic
+
+* Bug fixes:
+- Improved responsiveness when working with printers that are connected over Digital Factory
+- Improved Scarf Seam behavior when used on overhangs and the visualization of these seams in the preview for improved troubleshooting
+- Added an option to abort sending a cloud print job if the loading bar gets stuck
+- Updated the behavior for One At a Time print jobs to reduce the chance of collisions at the end of the printing process
+- Extruder End Gcode is now added to the end of the print process before Machine End Gcode
+- Fixed an issue where a model was still displayed as unprintable after switching the assigned extruder
+- Fixed an issue where unretracted travel moves could be generated over top surfaces when the Inside Travel Avoid Distance could not be applied. Such moves are now retracted instead
+- Fixed an issue where paint strokes on rotated models would not be picked up correctly when slicing
+- Fixed an issue where combing would add a lot of unnecessary travel due to a very small slit in layer outline
+- Updated the behavior of the preview tab when dragging and dropping in a Gcode file
+- Fixed an issue where enabling Z hop when retracted would apply the Z hop twice and move the nozzle to X0 Y0 at start of the print
+- Fixed an inconsistency in the Language and Theme Combobox in preferences
+- Fixed an issue that would cause a crash if the model was reloaded inside the paint mode
+- Fixed an issue where Top Surface Expansion was being applied inside the model without any Top Surface area
+- Fixed an issue where the flow of a fractional layer was not adjusted as expected
+- Fixed an issue where UV unwrapping sometimes failed on complex shapes, leading to incorrect color or material painting
+- Fixed a crash that could occur when exporting and sending very large print jobs over the network or Digital Factory Cloud
+- Improved the robustness of network printing to reduce crashes and error states when communication with printers fails
+- Fixed an issue where the configured build volume temperature limits could be bypassed in certain cases
+- Updated the Annealing or Drying Post Processing plugin so it now also works on UltiMaker 3D printers, contributed by @GregValiant
+
+* Bugs resolved since the Beta release
+- Fixed crashes when loading certain project files (3MF) on Linux
+- Prevented slice crashes when trying to paint on support blockers or modifier meshes by not allowing that unsupported operation
+- Fixed a bug where Overhanging Wall Speeds would be applied to tree support in multi extrusion printjobs
+- Updated bridging behavior so the lines prefer to align with the axis if the geometry allows
+- Fixed an issue where bridging logic caused large, inconsistent flow changes on some surfaces, leading to visible blobs and rough areas; flow is now more stable in those regions.
+- Corrected how flow is applied when using gradual flow adjustments so that extrusion transitions are smoother, align better with the expected behavior, and more consistent, improving overall quality.
+- Fixed a case where infill extrusion moves could skip the intended inward move, improving infill start placement and reducing small artefacts at infill boundaries.
+- Addressed a CuraEngine issue that caused slicing to crash when generating the inward infill move, making slicing more robust for tricky geometries.
+- Removed the nozzle move to X0 Y0 when Z Hop When Retracted was enabled
+- Fixed a bug where the Infill Skin Support would move through the Extra Infill Walls
+- Fixed an issue where bridging regions could contain many small dotted line segments, improving both appearance and strength of bridges.
+- Fixed a bug where 3MFs with custom materials would not be loaded properly
+- Updated file saving behavior so it can handle bigger files to be saved more reliably
+- Displayed clearer messages when using painting and face‑alignment which are unavailable in compatibility mode
+- Gcode now always sends the XY positions when either axis value is changed to make sure non-compliant machines still accept Cura-generated Gcode
+- Updated the material weight to correctly display for UltiMaker PPS CF and Nylon CF Slide materials
+- Polished the appearance and behavior of combobox controls in the Preferences dialog, making them more consistent and easier to use.
+
+* Printer definitions, profiles and materials:
+- Updated wall settings for the UltiMaker S6 and S8 to improve wall strength
+- Updated infill, skin, and shell settings for the UltiMaker S6 and S8 to reduce printing time and improve printed part quality
+- Introduced Visual Intent for ABS and PETG for the S8
+- Updated Retraction settings to reduce oozing and stringing in the UltiMaker S6 and S8
+- Introduced a generic ASA profile for the Factor 4
+- Updated the Brim Gap settings for UltiMaker 2+ Connect
+- Introduced Elegoo Centauri Carbon, contributed by @darthmolen
+- Introduced Toybox Alpha name to include Toybox Alpha Three, contributed by @lukbrew25
+- Updated settings for Elegoo Neptune 2 and Flsun V400, to have better default top layers with the infill set to 100%, contributed by @asterchades
+
+* Community Translations
+- Updated Japanese translations by @h1data
+- Brazilian Portuguese by @Patola
+
 [5.11]
 
 * New features and improvements:

@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-03-13 09:02+0100\n"
+"Report-Msgid-Bugs-To: plugins@ultimaker.com\n"
+"POT-Creation-Date: 2024-03-12 15:10+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -90,8 +90,7 @@ msgstr "Die Funktion Anpassschichten berechnet die Schichthöhe je nach Form des
 
 msgctxt "infill_wall_line_count description"
 msgid "Add extra walls around the infill area. Such walls can make top/bottom skin lines sag down less which means you need less top/bottom skin layers for the same quality at the cost of some extra material.\nThis feature can combine with the Connect Infill Polygons to connect all the infill into a single extrusion path without the need for travels or retractions if configured right."
-msgstr "Fügen Sie zusätzliche Wände um den Füllbereich hinzu. Derartige Wände können zu einem verringerten Absacken der oberen/unteren Außenhautlinien beitragen, was bedeutet, dass Sie weniger Außenhautschichten oben/unten bei derselben Qualität von Kosten für zusätzliches Material benötigen."
-" Diese Funktion ist verknüpfbar mit „Füllungspolygone verbinden“, um alle Füllungen mit einem einzigen Extrusionspfad zu verbinden, ohne dass hierzu Vorwärtsbewegungen oder Rückzüge erforderlich sind, sofern die richtige Konfiguration gewählt wurde."
+msgstr "Fügen Sie zusätzliche Wände um den Füllbereich hinzu. Derartige Wände können zu einem verringerten Absacken der oberen/unteren Außenhautlinien beitragen, was bedeutet, dass Sie weniger Außenhautschichten oben/unten bei derselben Qualität von Kosten für zusätzliches Material benötigen.\n Diese Funktion ist verknüpfbar mit „Füllungspolygone verbinden“, um alle Füllungen mit einem einzigen Extrusionspfad zu verbinden, ohne dass hierzu Vorwärtsbewegungen oder Rückzüge erforderlich sind, sofern die richtige Konfiguration gewählt wurde."
 
 msgctxt "platform_adhesion description"
 msgid "Adhesion"
@@ -1223,13 +1222,11 @@ msgstr "G-Code-Variante"
 
 msgctxt "machine_end_gcode description"
 msgid "G-code commands to be executed at the very end - separated by \n."
-msgstr "G-Code-Befehle, die am Ende ausgeführt werden sollen – getrennt durch "
-"."
+msgstr "G-Code-Befehle, die am Ende ausgeführt werden sollen – getrennt durch \\n."
 
 msgctxt "machine_start_gcode description"
 msgid "G-code commands to be executed at the very start - separated by \n."
-msgstr "G-Code-Befehle, die zu Beginn ausgeführt werden sollen – getrennt durch "
-"."
+msgstr "G-Code-Befehle, die zu Beginn ausgeführt werden sollen – getrennt durch \\n."
 
 msgctxt "material_guid description"
 msgid "GUID of the material. This is set automatically."
@@ -1993,8 +1990,7 @@ msgstr "Bevorzugen Sie eine absolute Einzugsposition des Extruders anstelle eine
 
 msgctxt "layer_0_z_overlap description"
 msgid "Make the first and second layer of the model overlap in the Z direction to compensate for the filament lost in the airgap. All models above the first model layer will be shifted down by this amount.\nIt may be noted that sometimes the second layer is printed below initial layer because of this setting. This is intended behavior"
-msgstr "Lassen Sie die erste und zweite Ebene des Modells in Z-Richtung überlappen, um das im Luftspalt verlorene Filament auszugleichen. Alle Modelle oberhalb der ersten Modellebene werden um diesen Betrag nach unten verschoben."
-"Es kann vorkommen, dass aufgrund dieser Einstellung die zweite Ebene unterhalb der ersten Ebene gedruckt wird. Dieses Verhalten ist beabsichtigt."
+msgstr "Lassen Sie die erste und zweite Ebene des Modells in Z-Richtung überlappen, um das im Luftspalt verlorene Filament auszugleichen. Alle Modelle oberhalb der ersten Modellebene werden um diesen Betrag nach unten verschoben.\nEs kann vorkommen, dass aufgrund dieser Einstellung die zweite Ebene unterhalb der ersten Ebene gedruckt wird. Dieses Verhalten ist beabsichtigt."
 
 msgctxt "meshfix description"
 msgid "Make the meshes more suited for 3D printing."
@@ -4182,8 +4178,7 @@ msgstr "Der horizontale Abstand zwischen der ersten Brim-Linie und der Kontur de
 
 msgctxt "skirt_gap description"
 msgid "The horizontal distance between the skirt and the first layer of the print.\nThis is the minimum distance. Multiple skirt lines will extend outwards from this distance."
-msgstr "Der horizontale Abstand zwischen dem Skirt und der ersten Schicht des Drucks."
-"Es handelt sich dabei um den Mindestabstand. Ab diesem Abstand werden mehrere Skirt-Linien in äußerer Richtung angebracht."
+msgstr "Der horizontale Abstand zwischen dem Skirt und der ersten Schicht des Drucks.\nEs handelt sich dabei um den Mindestabstand. Ab diesem Abstand werden mehrere Skirt-Linien in äußerer Richtung angebracht."
 
 msgctxt "lightning_infill_straightening_angle description"
 msgid "The infill lines are straightened out to save on printing time. This is the maximum angle of overhang allowed across the length of the infill line."
@@ -5301,10 +5296,6 @@ msgctxt "shell label"
 msgid "Walls"
 msgstr "Wände"
 
-msgctxt "wall_overhang_angle description"
-msgid "Walls that overhang more than this angle will be printed using overhanging wall settings. When the value is 90, no walls will be treated as overhanging. Overhang that gets supported by support will not be treated as overhang either."
-msgstr "Wände, die über diesen Winkel hinaus hängen, werden mithilfe der Einstellungen für Winkel für überhängende Wände gedruckt. Wenn der Wert 90 beträgt, werden keine Wände als überhängend behandelt. Überhänge, die von Stützstrukturen gestützt werden, werden ebenfalls nicht als Überhang behandelt."
-
 msgctxt "meshfix_fluid_motion_enabled description"
 msgid "When enabled tool paths are corrected for printers with smooth motion planners. Small movements that deviate from the general tool path direction are smoothed to improve fluid motions."
 msgstr "Wenn diese Option aktiviert ist, werden die Werkzeugpfade für Drucker mit Planern für fließende Bewegungen korrigiert. Kleine Bewegungen, die von der allgemeinen Werkzeugpfadrichtung abweichen, werden geglättet, um Fließbewegungen zu verbessern."
@@ -6010,8 +6001,8 @@ msgid "Walls and Lines"
 msgstr "Wände und Linien"
 
 msgctxt "wall_overhang_angle description"
-msgid "Walls that overhang more than this angle will be printed using overhanging wall settings. When the value is 90, no walls will be treated as overhanging. Overhang that gets supported by support will not be treated as overhang either. Furthermore, any line that's less than half overhanging will also not be treated as overhang."
-msgstr "Wände, die über diesen Winkel hinaus überhängen, werden mit den Einstellungen für überhängende Wände gedruckt. Bei einem Wert von 90 werden keine Wände als überhängend behandelt. Ein Überhang, der von einer Stütze gestützt wird, wird ebenfalls nicht als Überhang behandelt. Darüber hinaus wird auch jede Linie, die weniger als halb überhängt, nicht als Überhang behandelt."
+msgid "Walls that overhang more than this angle will be printed using overhanging wall settings. When the value is 90, no walls will be treated as overhanging. Furthermore, any line that's less than half overhanging will also not be treated as overhang."
+msgstr "Wände, die über diesen Winkel hinaus überhängen, werden mit den Einstellungen für überhängende Wände gedruckt. Bei einem Wert von 90 werden keine Wände als überhängend behandelt. Darüber hinaus wird auch jede Linie, die weniger als halb überhängt, nicht als Überhang behandelt."
 
 msgctxt "flooring_angles description"
 msgid "A list of integer line directions to use when the bottom surface skin layers use the lines or zig zag pattern. Elements from the list are used sequentially as the layers progress and when the end of the list is reached, it starts at the beginning again. The list items are separated by commas and the whole list is contained in square brackets. Default is an empty list which means use the traditional default angles (45 and 135 degrees)."
@@ -6289,8 +6280,8 @@ msgctxt "material_max_flowrate description"
 msgid "Maximum flow rate that the printer can extrude for the material"
 msgstr "Die maximale Flow Rate, mit der der Drucker mit dem verwendeten Material extrudieren kann"
 
-msgctxt "multi_material_paint_depth label"
-msgid "Multi-material Depth"
+msgctxt "multi_material_paint_deepness label"
+msgid "Multi-material Deepness"
 msgstr "Multi-Material-Tiefe"
 
 msgctxt "multi_material_paint_resolution label"
@@ -6309,8 +6300,8 @@ msgctxt "machine_scan_first_layer label"
 msgid "Scan the first layer"
 msgstr "Erste Schicht scannen"
 
-msgctxt "multi_material_paint_depth description"
-msgid "The depth of the painted details inside the model. A higher depth will provide a better interlocking, but increase slicing time and memory. Set a very high value to go as deep as possible. The actually calculated depth may vary."
+msgctxt "multi_material_paint_deepness description"
+msgid "The deepness of the painted details inside the model. A higher deepness will provide a better interlocking, but increase slicing time and memory. Set a very high value to go as deep as possible. The actually calculated deepness may vary."
 msgstr "Die Tiefe der bemalten Details innerhalb des Modells. Eine höhere Tiefe ermöglicht eine bessere Verzahnung, steigert jedoch die Slicing-Zeit und den Speicherbedarf. Wählen Sie einen sehr hohen Wert, um eine möglichst große Tiefe zu erreichen. Die tatsächlich berechnete Tiefe kann variieren."
 
 msgctxt "build_volume_fan_speed description"
@@ -6340,3 +6331,467 @@ msgstr "Wenn der Einzug während der Bewegung aktiviert ist und die Bewegung lä
 msgctxt "machine_scan_first_layer description"
 msgid "Whether to scan the first layer for layer adhesion problems."
 msgstr "Wählen Sie, ob die erste Schicht auf Probleme mit der Schichthaftung gescannt werden soll."
+
+msgctxt "infill_pattern description"
+msgid "<html>The pattern of the infill material of the print.<ul><li>The Line and Zig Zag infill swap direction on alternate layers, reducing material cost.</li><li>The Grid, Triangle, Tri-Hexagon, Cubic, Octet, Quarter Cubic, Cross, and Concentric patterns are fully printed every layer.</li><li>Gyroid, Honeycomb, Octagon, Cubic, Quarter Cubic, and Octet infill change with every layer to provide a more equal distribution of strength over each direction.</li><li>Lightning infill tries to minimize the infill, by only supporting the ceiling of the object.</li></ul>⚠ Grid, Triangles, and Cubic infill patterns contain intersecting lines, that may cause your nozzle to bump into printed lines, and your printer to vibrate. Use with caution.<br/></html>"
+msgstr "<html>Das Füllmuster des Drucks.<ul><li>Die Füllmuster Linie und Zickzack wechseln in jeder zweiten Schicht die Richtung, was Material spart.</li><li>Die Muster Gitter, Dreieck, Tri-Hexagon, Kubisch, Oktett, Viertel-Kubisch, Kreuz und Konzentrisch werden in jeder Schicht vollständig gedruckt.</li><li>Gyroid, Wabe, Achteck, Kubisch, Viertel-Kubisch und Oktett ändern sich mit jeder Schicht, um eine gleichmäßigere Verteilung der Festigkeit in alle Richtungen zu gewährleisten.</li><li>Die Füllung Blitz versucht, das Füllmaterial zu minimieren, indem nur die Decke des Objekts gestützt wird.</li></ul>⚠ Die Füllmuster Gitter, Dreieck und Kubisch enthalten sich kreuzende Linien. Dies kann dazu führen, dass die Düse gegen gedruckte Linien stößt und der Drucker vibriert. Mit Vorsicht verwenden.<br/></html>"
+
+msgctxt "roofing_expansion description"
+msgid "Determines how much the top surfaces are expanded beneath overlapping surfaces. By adjusting this value, you can ensure that the outer edges of the top surfaces are concealed by the layers above, resulting in a better visual quality, particularly for models with curved surfaces."
+msgstr "Bestimmt, wie weit die oberen Oberflächen unter überlappende Oberflächen erweitert werden. Durch Anpassen dieses Wertes können Sie sicherstellen, dass die Außenkanten der oberen Oberflächen von den darüber liegenden Schichten verdeckt werden. Dies führt zu einer besseren visuellen Qualität, insbesondere bei Modellen mit gewölbten Oberflächen."
+
+msgctxt "infill_pattern option honeycomb"
+msgid "Honeycomb"
+msgstr "Wabe"
+
+msgctxt "support_pattern option honeycomb"
+msgid "Honeycomb"
+msgstr "Wabe"
+
+msgctxt "infill_end_move_inwards_length label"
+msgid "Infill End Move Inwards Length"
+msgstr "Bewegungslänge nach innen am Füllungsende"
+
+msgctxt "skin_support label"
+msgid "Infill Skin Support"
+msgstr "Füllungs-Außenhautunterstützung"
+
+msgctxt "infill_start_move_inwards_length label"
+msgid "Infill Start Move Inwards Length"
+msgstr "Bewegungslänge nach innen am Füllungsstart"
+
+msgctxt "infill_move_inwards_length label"
+msgid "Infill Start/End Move Inwards Length"
+msgstr "Bewegungslänge nach innen am Füllungsstart/-ende"
+
+msgctxt "bridge_interlace_lines label"
+msgid "Interlace Bridge Lines"
+msgstr "Brückenlinien verflechten"
+
+msgctxt "skin_support_interlace_lines label"
+msgid "Interlace Skin Support Lines"
+msgstr "Linien der Außenhautunterstützung verflechten"
+
+msgctxt "layer_start_at_z_seam label"
+msgid "Layer Start at Z Seam"
+msgstr "Schichtstart an der Z-Naht"
+
+msgctxt "z_seam_position option middle"
+msgid "Middle"
+msgstr "Mitte"
+
+msgctxt "multi_material_paint_depth label"
+msgid "Multi-material Depth"
+msgstr "Multi-Material-Tiefe"
+
+msgctxt "machine_time_estimation_factor description"
+msgid "Multiplier for adjusting print time estimates. 100% shows original estimate. Higher values indicate longer actual print times."
+msgstr "Multiplikator zur Anpassung der Druckzeitschätzung. 100 % zeigt die ursprüngliche Schätzung an. Höhere Werte bedeuten längere tatsächliche Druckzeiten."
+
+msgctxt "infill_pattern option octagon"
+msgid "Octagon"
+msgstr "Achteck"
+
+msgctxt "support_pattern option octagon"
+msgid "Octagon"
+msgstr "Achteck"
+
+msgctxt "skin_support_fan_speed description"
+msgid "Percentage fan speed to use when printing skin support."
+msgstr "Prozentsatz der Lüfterdrehzahl beim Drucken der Außenhautunterstützung."
+
+msgctxt "machine_time_estimation_factor label"
+msgid "Print Time Estimation Factor"
+msgstr "Faktor für Druckzeitschätzung"
+
+msgctxt "skin_support description"
+msgid "Print a solid infill pattern just below skin to avoid printing the skin over air."
+msgstr "Druckt ein massives Füllmuster direkt unter der Außenhaut, um zu vermeiden, dass die Außenhaut in die Luft gedruckt wird."
+
+msgctxt "skin_support_density label"
+msgid "Skin Support Density"
+msgstr "Dichte der Außenhautunterstützung"
+
+msgctxt "skin_support_fan_speed label"
+msgid "Skin Support Fan Speed"
+msgstr "Lüfterdrehzahl für Außenhautunterstützung"
+
+msgctxt "skin_support_material_flow label"
+msgid "Skin Support Flow"
+msgstr "Fluss der Außenhautunterstützung"
+
+msgctxt "skin_support_speed label"
+msgid "Skin Support Speed"
+msgstr "Geschwindigkeit der Außenhautunterstützung"
+
+msgctxt "layer_start_at_z_seam description"
+msgid "Start printing at the Z seam position."
+msgstr "Beginnt den Druck an der Position der Z-Naht."
+
+msgctxt "z_seam_x description"
+msgid "The X coordinate of the position near where to start printing each part in a layer. When Z Seam Relative is disabled, this is an absolute position on the buildplate. When enabled, this is relative to each object's center."
+msgstr "Die X-Koordinate der Position, in deren Nähe der Druck jedes Teils in einer Schicht beginnen soll. Wenn „Z-Naht relativ\" deaktiviert ist, ist dies eine absolute Position auf der Druckplatte. Wenn aktiviert, ist dies relativ zur Mitte jedes Objekts."
+
+msgctxt "z_seam_y description"
+msgid "The Y coordinate of the position near where to start printing each part in a layer. When Z Seam Relative is disabled, this is an absolute position on the buildplate. When enabled, this is relative to each object's center."
+msgstr "Die Y-Koordinate der Position, in deren Nähe der Druck jedes Teils in einer Schicht beginnen soll. Wenn „Z-Naht relativ\" deaktiviert ist, ist dies eine absolute Position auf der Druckplatte. Wenn aktiviert, ist dies relativ zur Mitte jedes Objekts."
+
+msgctxt "skin_support_density description"
+msgid "The density of the skin support layer. Values less than 100 will increase the gaps between the lines."
+msgstr "Die Dichte der Schicht für die Außenhautunterstützung. Werte unter 100 vergrößern die Lücken zwischen den Linien."
+
+msgctxt "multi_material_paint_depth description"
+msgid "The depth of the painted details inside the model. A higher depth will provide a better interlocking, but increase slicing time and memory. Set a very high value to go as deep as possible. The actually calculated depth may vary."
+msgstr "Die Tiefe der bemalten Details innerhalb des Modells. Eine höhere Tiefe ermöglicht eine bessere Verzahnung, steigert jedoch die Slicing-Zeit und den Speicherbedarf. Wählen Sie einen sehr hohen Wert, um eine möglichst große Tiefe zu erreichen. Die tatsächlich berechnete Tiefe kann variieren."
+
+msgctxt "z_seam_position description"
+msgid "The position near where to start printing each part in a layer. Note: For the 'Middle' option, the reference point differs critically based on Z Seam Relative setting - it will be the middle of the buildplate (absolute) or the middle of each object (relative), resulting in completely different seam placements."
+msgstr "Die Position, in deren Nähe der Druck jedes Teils in einer Schicht beginnen soll. Hinweis: Bei der Option „Mitte\" unterscheidet sich der Referenzpunkt je nach Einstellung von „Z-Naht relativ\" entscheidend – Referenzpunkt ist entweder die Mitte der Druckplatte (absolut) oder die Mitte jedes Objekts (relativ), was zu völlig unterschiedlichen Platzierungen der Naht führt."
+
+msgctxt "skin_support_speed description"
+msgid "The speed at which skin support regions are printed."
+msgstr "Die Geschwindigkeit, mit der Bereiche der Außenhautunterstützung gedruckt werden."
+
+msgctxt "roofing_expansion label"
+msgid "Top Surface Expansion"
+msgstr "Erweiterung der oberen Oberfläche"
+
+msgctxt "bridge_interlace_lines description"
+msgid "When enabled, bridging lines will be printed interlaced, i.e. in 2 monotonic passes so that adjacent lines won't be printed just after each other. The lines of the first pass then have more time to cool down and are stronger when the second pass is added."
+msgstr "Wenn aktiviert, werden Brückenlinien verflochten gedruckt, d. h. in zwei monotonen Durchgängen, sodass benachbarte Linien nicht unmittelbar nacheinander gedruckt werden. Die Linien des ersten Durchgangs haben so mehr Zeit zum Abkühlen und sind fester, wenn der zweite Durchgang hinzugefügt wird."
+
+msgctxt "skin_support_interlace_lines description"
+msgid "When enabled, skin support lines will be printed interlaced, i.e. in 2 monotonic passes so that adjacent lines won't be printed just after each other. The lines of the first pass then have more time to cool down and are stronger when the second pass is added."
+msgstr "Wenn aktiviert, werden Linien der Außenhautunterstützung verflochten gedruckt, d. h. in zwei monotonen Durchgängen, sodass benachbarte Linien nicht unmittelbar nacheinander gedruckt werden. Die Linien des ersten Durchgangs haben so mehr Zeit zum Abkühlen und sind fester, wenn der zweite Durchgang hinzugefügt wird."
+
+msgctxt "z_seam_relative description"
+msgid "When enabled, the z seam coordinates are relative to each part's centre. When disabled, the coordinates define an absolute position on the build plate. This setting is critical for the 'Middle' Z Seam Position option: relative positioning places the seam at the middle of each object, while absolute positioning places it at the middle of the buildplate, resulting in completely different seam placements."
+msgstr "Wenn aktiviert, beziehen sich die Z-Naht-Koordinaten relativ auf die Mitte jedes Teils. Wenn deaktiviert, definieren die Koordinaten eine absolute Position auf der Druckplatte. Diese Einstellung ist entscheidend für die Z-Naht-Option „Mitte\": Die relative Positionierung platziert die Naht in der Mitte jedes Objekts, während die absolute Positionierung sie in der Mitte der Druckplatte platziert, was zu völlig unterschiedlichen Platzierungen der Naht führt."
+
+msgctxt "skin_support_material_flow description"
+msgid "When printing skin support regions, the amount of material extruded is multiplied by this value."
+msgstr "Beim Drucken von Bereichen der Außenhautunterstützung wird die Menge des extrudierten Materials mit diesem Wert multipliziert."
+
+msgctxt "infill_start_move_inwards_length description"
+msgid "When starting infill print, add an inwards extrusion move so that the tips of the infill won't impact the outer wall. This can be useful when the infill is printed at very high speed."
+msgstr "Fügt beim Start des Füllungsdrucks eine Extrusionsbewegung nach innen hinzu, damit die Spitzen der Füllung nicht gegen die Außenwand stoßen. Dies kann nützlich sein, wenn die Füllung mit sehr hoher Geschwindigkeit gedruckt wird."
+
+msgctxt "infill_end_move_inwards_length description"
+msgid "When starting or ending infill print, add an inwards extrusion move so that the tips of the infill won't impact the outer wall. This can be useful when the infill is printed at very high speed."
+msgstr "Fügt beim Start oder Ende des Füllungsdrucks eine Extrusionsbewegung nach innen hinzu, damit die Spitzen der Füllung nicht gegen die Außenwand stoßen. Dies kann nützlich sein, wenn die Füllung mit sehr hoher Geschwindigkeit gedruckt wird."
+
+msgctxt "infill_move_inwards_length description"
+msgid "When starting or ending infill print, add an inwards extrusion move so that the tips of the infill won't impact the outer wall. This can be useful when the infill is printed at very high speed."
+msgstr "Fügt beim Start oder Ende des Füllungsdrucks eine Extrusionsbewegung nach innen hinzu, damit die Spitzen der Füllung nicht gegen die Außenwand stoßen. Dies kann nützlich sein, wenn die Füllung mit sehr hoher Geschwindigkeit gedruckt wird."
+
+msgctxt "travel_retract_before_outer_wall description"
+msgid "<html>Retraction behavior when moving to the start of an outer wall:<ul><li><b>Automatic:</b> Retraction will be calculated according to other settings</li><li><b>Always:</b> All the travel moves to outer walls will be retracted</li><li><b>Never:</b> All the travel moves to outer walls will <b>not</b> be retracted</li><li><b>From infill unretracted:</b> The travel move from an infill area to an outer wall will be unretracted, others will use automatic</li></ul></html>"
+msgstr "<html>Rückzug-Verhalten beim Start einer Außenwand:<ul><li><b>Automatisch:</b> Der Rückzug wird entsprechend der anderen Einstellungen berechnet.</li><li><b>Immer:</b> Alle Bewegungen zu Außenwänden werden zurückgezogen.</li><li><b>Niemals:</b> Alle Bewegungen zu Außenwänden werden <b>nicht</b> zurückgezogen.</li><li><b>Vom Infill unverzogen:</b> Bewegungen vom Infill-Bereich zu einer Außenwand werden nicht zurückgezogen; andere Bewegungen folgen der automatischen Einstellung</li></ul></html>"
+
+msgctxt "infill_start_end_preference description"
+msgid "<ul><li><b>Start at closest:</b> Infill will start at the position that is the closest to the previous position.</li><li><b>Start at random:</b> Use a random position for each infill area. This prevents one segment becoming the strongest, but it does so at the cost of an additional travel move.</li><li><b>End close to seam:</b> the infill lines will be ordered so that they end as close as possible to the next wall seam. If required, an infill line will be split to provide an appropriate ending position. This helps shortening the travel move between the infill and the wall start position, which should provide a better wall seam, at the cost of adding travel moves during infill print.<br/>ℹ️ Note that this will be applied only when walls are printed just after infill.</li></ul>"
+msgstr "<ul><li><b>Start an der nächstgelegenen Position:</b> Das Infill beginnt an der Position, die der vorherigen Position am nächsten liegt.</li><li><b>Start an zufälliger Position:</b> Jeder Infill-Bereich beginnt an einer zufälligen Position. Dadurch wird verhindert, dass ein Bereich besonders stark wird; es entsteht jedoch eine zusätzliche Leerfahrt.</li><li><b>Ende nahe Naht:</b> Infill-Linien enden möglichst nah an der nächsten Wandnaht. Gegebenenfalls werden Linien aufgeteilt, um eine passende Endposition zu ermöglichen. Dies verbessert die Wandnaht, führt jedoch zu zusätzlichen Leerfahrten.<br/>ℹ️ Hinweis: Gilt nur, wenn die Wände direkt nach dem Infill gedruckt werden.</li></ul>"
+
+msgctxt "material_delta_temperature_roofing description"
+msgid "A temperature delta to be applied when printing the top-surface layers. This can help with getting a smoother surface when printing at very high speed. Note that it will be applied without waiting for the temperature to be reached, so it should remain low."
+msgstr "Temperaturdifferenz oberste Schichten: Diese Einstellung wird beim Drucken der obersten Schichten angewendet und kann helfen, eine glattere Oberfläche bei sehr hohen Druckgeschwindigkeiten zu erzielen. Hinweis: Die Temperaturdifferenz wird sofort angewendet, ohne auf das Erreichen der Zieltemperatur zu warten, daher sollte sie niedrig bleiben."
+
+msgctxt "travel_retract_before_outer_wall option force_retracted"
+msgid "Always"
+msgstr "Immer"
+
+msgctxt "travel_retract_before_outer_wall option automatic"
+msgid "Automatic"
+msgstr "Automatisch"
+
+msgctxt "support_infill_multiplier description"
+msgid "Convert each support infill line to this many lines. The extra lines do not cross over each other, but avoid each other. This makes the infill stiffer, but increases print time and material usage."
+msgstr "Support-Infill-Multiplikator: Ersetzt jede Stützlinie durch die angegebene Anzahl paralleler Linien. Diese zusätzlichen Linien kreuzen sich nicht, sondern verlaufen versetzt zueinander. Dadurch wird die Steifigkeit und Stabilität der Stützstruktur erhöht, allerdings verlängert sich die Druckzeit und der Materialverbrauch."
+
+msgctxt "initial_layer_inset_direction description"
+msgid "Determines the order in which walls are printed on the initial layer. This allows different wall ordering specifically for the first layer to improve bed adhesion. When not changed by user, the Wall Ordering setting value is used."
+msgstr "Wand-Reihenfolge der ersten Schicht: Legt die Reihenfolge fest, in der die Wände der ersten Schicht gedruckt werden. Eine gezielte Anpassung kann die Haftung auf dem Druckbett verbessern. Wird keine spezielle Einstellung vorgenommen, verwendet der Slicer die Standard-Reihenfolge der Wände."
+
+msgctxt "support_lightning_angle description"
+msgid "Determines when a lightning infill layer has to support anything above it. Measured in the angle given the thickness of a layer."
+msgstr "Stützwinkel Lightning-Infill – allgemeine Unterstützung: Legt fest, ab welchem Überhangswinkel die Lightning-Infill-Schicht irgendetwas darüberliegendes stützen muss. Der Winkel wird in Bezug auf die Schichtdicke gemessen."
+
+msgctxt "support_lightning_overhang_angle description"
+msgid "Determines when a lightning infill layer has to support the lines above it. Measured in the angle given the thickness."
+msgstr "Stützwinkel Lightning-Infill – Linien: Legt fest, ab welchem Überhangswinkel die Lightning-Infill-Schicht die darüberliegenden Linien stützen muss. Der Winkel wird in Bezug auf die Schichtdicke gemessen."
+
+msgctxt "infill_start_end_preference option end_close_to_seam"
+msgid "End close to seam"
+msgstr "Ende nahe Naht"
+
+msgctxt "travel_retract_before_outer_wall option force_not_retracted_from_infill"
+msgid "From infill unretracted"
+msgstr "Vom Infill unverzogen"
+
+msgctxt "support_brim_minimum_hole_area description"
+msgid "Holes in the support brim that have an area less than this value will be filtered out, resulting in a more consistent brim. Set to 0 to have a fully generated support brim"
+msgstr "Mindestlochfläche im Support-Brim: Löcher im Support-Brim, deren Fläche kleiner als dieser Wert ist, werden herausgefiltert, wodurch ein gleichmäßigerer Brim entsteht. Setzen Sie den Wert auf 0, um einen vollständig generierten Support-Brim zu erhalten."
+
+msgctxt "infill_start_end_preference label"
+msgid "Infill Start/End Preference"
+msgstr "Infill Start-/Endpräferenz"
+
+msgctxt "initial_layer_inset_direction label"
+msgid "Initial Layer Wall Ordering"
+msgstr "Wand-Reihenfolge der ersten Schicht"
+
+msgctxt "initial_layer_inset_direction option inside_out"
+msgid "Inside To Outside"
+msgstr "Von innen nach außen"
+
+msgctxt "support_pattern option lightning"
+msgid "Lightning"
+msgstr "Lightning-Infill"
+
+msgctxt "support_brim_minimum_hole_area label"
+msgid "Minimum hole area in brim support"
+msgstr "Mindestlochfläche im Support-Brim"
+
+msgctxt "travel_retract_before_outer_wall option force_not_retracted"
+msgid "Never"
+msgstr "Niemals"
+
+msgctxt "initial_layer_inset_direction option outside_in"
+msgid "Outside To Inside"
+msgstr "Von außen nach innen"
+
+msgctxt "infill_start_end_preference option start_closest"
+msgid "Start at closest"
+msgstr "Start an der nächstgelegenen Position"
+
+msgctxt "infill_start_end_preference option start_random"
+msgid "Start at random"
+msgstr "Start an zufälliger Position"
+
+msgctxt "support_infill_multiplier label"
+msgid "Support Infill Line Multiplier"
+msgstr "Support-Infill-Linienmultiplikator"
+
+msgctxt "support_lightning_angle label"
+msgid "Support Lightning Angle"
+msgstr "Stützwinkel für Lightning-Infill"
+
+msgctxt "support_lightning_overhang_angle label"
+msgid "Support Lightning Overhang Angle"
+msgstr "Überhangwinkel für Lightning-Support"
+
+msgctxt "support_lightning_prune_angle label"
+msgid "Support Lightning Prune Angle"
+msgstr "Reduktionswinkel Lightning-Stützstruktur"
+
+msgctxt "support_lightning_straightening_angle label"
+msgid "Support Lightning Straightening Angle"
+msgstr "Begradigungswinkel Lightning-Stützstruktur"
+
+msgctxt "material_delta_temperature_roofing label"
+msgid "Temperature Delta Top Surface"
+msgstr "Temperaturdifferenz oberste Schicht"
+
+msgctxt "support_lightning_prune_angle description"
+msgid "The endpoints of infill lines are shortened to save on material. This setting is the angle of overhang of the endpoints of these lines."
+msgstr "Verkürzung der Infill-Endpunkte: Die Endpunkte von Infill-Linien werden verkürzt, um Material zu sparen. Diese Einstellung legt den Überhangswinkel der Endpunkte fest."
+
+msgctxt "support_lightning_straightening_angle description"
+msgid "The infill lines are straightened out to save on printing time. This is the maximum angle of overhang allowed across the length of the infill line."
+msgstr "Begradigen der Infill-Linien: Die Infill-Linien werden begradigt, um die Druckzeit zu reduzieren. Diese Einstellung legt den maximal zulässigen Überhangwinkel entlang der Infill-Linie fest."
+
+msgctxt "support_tree_smooth_layers label"
+msgid "Branch Smoothing Layers"
+msgstr "Zweig-Glättungsschichten"
+
+msgctxt "bridge_wall_max_deviation description"
+msgid "Bridge-walls shouldn't deviate from straight lines more than this, anything that falls outside of the area of maximum allowed deviation (defined by the aligned bounding box around the anchor points) isn't considered a bridging wall. Skin lines are already straight."
+msgstr "Brückenwände sollten nicht mehr als diese Abweichung von geraden Linien aufweisen. Alle Elemente, die außerhalb der maximal zulässigen Abweichung liegen (definiert durch den ausgerichteten Begrenzungsrahmen um die Ankerpunkte), gelten nicht als Brückenwand. Hautlinien verlaufen bereits gerade."
+
+msgctxt "support_brim_enable label"
+msgid "Enable Inner Support Base"
+msgstr "Innere Stützbasis aktivieren"
+
+msgctxt "support_outer_brim_enable label"
+msgid "Enable Outer Support Base"
+msgstr "Äußere Stützbasis aktivieren"
+
+msgctxt "support_outer_brim_enable description"
+msgid "Generate a base around the support infill regions of the first layers. Enabling this setting increases the adhesion of support to the build plate."
+msgstr "Erzeugen Sie eine Basis um die Stützausfüllbereiche der ersten Schichten. Das Aktivieren dieser Einstellung erhöht die Haftung der Stützstruktur auf der Bauplatte."
+
+msgctxt "support_brim_enable description"
+msgid "Generate a base within the support infill regions of the first layers. Enabling this setting increases the adhesion of support to the build plate."
+msgstr "Erzeugen Sie eine Basis innerhalb der Stützausfüllbereiche der ersten Schichten. Das Aktivieren dieser Einstellung verbessert die Haftung der Stützstruktur auf der Bauplatte."
+
+msgctxt "wall_x_inset label"
+msgid "Inner Wall Inset"
+msgstr "Einschub der Innenwand"
+
+msgctxt "wall_x_inset description"
+msgid "Inset applied to the path of the inner wall(s). The infill will move along with the new boundary set by the innermost inner wall"
+msgstr "Der Einschub wird auf den Verlauf der Innenwand bzw. Innenwände angewendet. Die Füllung verschiebt sich dabei entlang der neuen Begrenzung, die durch die innerste Innenwand festgelegt wird."
+
+msgctxt "bridge_wall_max_deviation label"
+msgid "Maximum Bridge Deviation"
+msgstr "Maximale Brückenabweichung"
+
+msgctxt "minimum_infill_line_length label"
+msgid "Minimum Infill Line Length"
+msgstr "Mindestlänge der Fülllinie"
+
+msgctxt "support_wall_thickness_layer_smooth description"
+msgid "Number of layers where the support wall line width transition is smoothed out over. (This may still create jumps when one area splits off from the other though.)"
+msgstr "Die Anzahl der Schichten, bei denen die Übergänge der Linienbreite der Stützwand geglättet werden (dabei kann es allerdings weiterhin zu Sprüngen kommen, wenn sich ein Bereich von einem anderen abspaltet)."
+
+msgctxt "support_wall_thickness_bottom_layers description"
+msgid "Number of layers, counted from the build-plate, where support-walls will use the non-enlarged support wall thickness (not accounting for line-width smoothing)."
+msgstr "Die Anzahl der Schichten, gezählt ab der Bauplatte, bei denen für die Stützwände die nicht vergrößerte Stützwandstärke verwendet wird (die Linienbreitenglättung wird dabei nicht berücksichtigt)."
+
+msgctxt "support_wall_thickness_top_layers description"
+msgid "Number of layers, counted from the closest tip of the branches downwards, where support-walls will use the non-enlarged support wall thickness (not accounting for line-width smoothing)."
+msgstr "Die Anzahl der Schichten, gezählt von der nächstgelegenen Spitze der Zweige nach unten, bei denen die Stützwände die nicht vergrößerte Stützwandstärke verwenden (die Linienbreitenglättung wird dabei nicht berücksichtigt)."
+
+msgctxt "top_bottom_skin_merge_distance description"
+msgid "On sloped areas especially, top/bottom can become very small or narrow, while skin is nearby. This will sometimes cause walls not to print well. Merge top/bottom into skin when areas become too thin, where 'too thin' is defined by the merge distance (any thinner is merged into a neighbouring area if present)."
+msgstr "Besonders an geneigten Stellen können die oberen und unteren Bereiche sehr klein oder schmal werden, wenn sich die Haut in der Nähe befindet. Dies verhindert manchmal einen sauberen Wanddruck. Fügen Sie deshalb die oberen und unteren Bereiche mit der Haut zusammen, wenn diese zu dünn werden, wobei „zu dünn\" über den Zusammenführungsabstand definiert wird (alles, was dünner ist, wird mit einem benachbarten Bereich zusammengeführt, sofern vorhanden)."
+
+msgctxt "support_base_height label"
+msgid "Support Base Height"
+msgstr "Höhe der Stützbasis"
+
+msgctxt "support_base_inside_width label"
+msgid "Support Base Inside Width"
+msgstr "Innenbreite der Stützbasis"
+
+msgctxt "support_base_outside_width label"
+msgid "Support Base Outside Width"
+msgstr "Außenbreite der Stützbasis"
+
+msgctxt "support_base_curve_magnitude label"
+msgid "Support Base Slope"
+msgstr "Neigung der Stützbasis"
+
+msgctxt "support_base_width label"
+msgid "Support Base Width"
+msgstr "Breite der Stützbasis"
+
+msgctxt "support_enlarged_wall_thickness label"
+msgid "Support Enlarged Wall Thickness"
+msgstr "Stärke der vergrößerten Wand der Stützstruktur"
+
+msgctxt "support_brim_line_count label"
+msgid "Support Inner Brim Line Count"
+msgstr "Anzahl der inneren Brimlinien der Stützstruktur"
+
+msgctxt "support_brim_width label"
+msgid "Support Inner Brim Width"
+msgstr "Breite der inneren Brims der Stützstruktur"
+
+msgctxt "support_inside_base_height label"
+msgid "Support Inside Base Height"
+msgstr "Höhe der Innenbasis der Stützstruktur"
+
+msgctxt "support_inside_base_curve_magnitude label"
+msgid "Support Inside Base Slope"
+msgstr "Neigung der Innenbasis der Stützstruktur"
+
+msgctxt "support_outside_base_height label"
+msgid "Support Outside Base Height"
+msgstr "Höhe der Außenbasis der Stützstruktur"
+
+msgctxt "support_outside_base_curve_magnitude label"
+msgid "Support Outside Base Slope"
+msgstr "Neigung der Außenbasis der Stützstruktur"
+
+msgctxt "support_paint_resolution label"
+msgid "Support Painting Precision"
+msgstr "Auftragungsgenauigkeit der Stützstruktur"
+
+msgctxt "support_wall_thickness_layer_smooth label"
+msgid "Support Wall Smooth Layer Width"
+msgstr "Breite der glatten Schicht der Stützwand"
+
+msgctxt "support_wall_thickness label"
+msgid "Support Wall Thickness"
+msgstr "Stärke der Stützwand"
+
+msgctxt "support_wall_thickness_bottom_layers label"
+msgid "Support Wall Unenlarged Bottom Layers"
+msgstr "Nicht vergrößerte Bodenschichten der Stützwand"
+
+msgctxt "support_wall_thickness_top_layers label"
+msgid "Support Wall Unenlarged Top Layers"
+msgstr "Nicht vergrößerte Oberschichten der Stützwand"
+
+msgctxt "retraction_combing_avoid_distance description"
+msgid "The distance between the nozzle and outer walls when travelling inside a model."
+msgstr "Der Abstand zwischen der Düse und den Außenwänden während der Bewegung innerhalb eines Modells."
+
+msgctxt "support_inside_base_height description"
+msgid "The height of the inside support base. Increasing this value will result in a sturdier support because the base will be thicker. If this setting is too low, the supports will not have a sturdy base."
+msgstr "Die Höhe der inneren Stützbasis. Ein höherer Wert führt zu einer stabileren Stützstruktur, da die Basis entsprechend stärker ausgeführt ist. Wenn dieser Wert zu niedrig ist, erhalten die stützenden Elemente keine stabile Basis."
+
+msgctxt "support_outside_base_height description"
+msgid "The height of the outside support base. Increasing this value will result in a sturdier support because the base will be thicker. If this setting is too low, the supports will not have a sturdy base."
+msgstr "Die Höhe der äußeren Stützbasis. Ein höherer Wert führt zu einer stabileren Stützstruktur, da die Basis entsprechend stärker ausgeführt ist. Wenn dieser Wert zu niedrig ist, erhalten die stützenden Elemente keine stabile Basis."
+
+msgctxt "support_base_height description"
+msgid "The height of the support base. Increasing this value will result in a sturdier support because the base will be wider. If this setting is too low, the supports will not have a sturdy base."
+msgstr "Die Höhe der Stützbasis. Ein höherer Wert führt zu einer stabileren Stützstruktur, da die Basis entsprechend breiter ausgeführt ist. Wenn dieser Wert zu niedrig ist, erhalten die stützenden Elemente keine stabile Basis."
+
+msgctxt "support_inside_base_curve_magnitude description"
+msgid "The magnitude factor used for the slope of the inside support base. If you increase this value, the base will become slimmer. If you decrease it, the base will become thicker."
+msgstr "Der Skalierungsfaktor für die Neigung der inneren Stützbasis. Ein höherer Wert führt zu einer dünneren Basis, ein niedrigerer Wert zu einer dickeren."
+
+msgctxt "support_outside_base_curve_magnitude description"
+msgid "The magnitude factor used for the slope of the outside support base. If you increase this value, the base will become slimmer. If you decrease it, the base will become thicker."
+msgstr "Der Skalierungsfaktor für die Neigung der äußeren Stützbasis. Ein höherer Wert führt zu einer dünneren Basis, ein niedrigerer Wert zu einer dickeren."
+
+msgctxt "support_base_curve_magnitude description"
+msgid "The magnitude factor used for the slope of the support base. If you increase this value, the base will become slimmer. If you decrease it, the base will become thicker."
+msgstr "Der Skalierungsfaktor für die Neigung der Stützbasis. Ein höherer Wert führt zu einer dünneren Basis, ein niedrigerer Wert zu einer dickeren."
+
+msgctxt "support_brim_line_count description"
+msgid "The number of lines used for the support inside brim. More brim lines enhance adhesion to the build plate, at the cost of some extra material."
+msgstr "Die Anzahl der Linien für den inneren Brim der Stützstruktur. Mehr Brimlinien erhöhen die Haftung auf der Bauplatte, allerdings wird auch etwas mehr Material verbraucht."
+
+msgctxt "support_tree_smooth_layers description"
+msgid "The positions of the tree support branches will be adjusted to smooth them over the specified number of layers using a rolling window average. This improves inter-layer adhesion and sturdiness, but an excessively high value may cause the structure to bend too close to the model or compromise its integrity."
+msgstr "Die Positionen der Stützzweige des Baums werden angepasst, um sie über die festgelegte Anzahl von Schichten hinweg mithilfe eines gleitenden Durchschnitts zu glätten. Das erhöht die Haftung zwischen den Schichten und verbessert die Stabilität – ein zu hoher Wert kann aber dazu führen, dass sich die Struktur zu nah am Modell verbiegt oder dass dessen Integrität beeinträchtigt wird."
+
+msgctxt "support_paint_resolution description"
+msgid "The precision of the details when generating support based on painting data. A lower precision will provide more details, but increase the slicing time and memory."
+msgstr "Die Detailgenauigkeit bei der Erstellung von Stützstrukturen auf Basis von Auftragungsdaten. Eine geringere Genauigkeit liefert mehr Details, erhöht dafür aber die Slicing-Zeit und den Speicherbedarf."
+
+msgctxt "support_enlarged_wall_thickness description"
+msgid "The thickness of the walls with which to surround the support infill, when adhesion with the above/below layer is very low. Using larger or extra walls in this case will improve adhesion and make the branch sturdier."
+msgstr "Die Stärke der Wände, mit denen die Stützfüllung umgeben wird, wenn die Haftung zur darüber- bzw. darunterliegenden Schicht sehr niedrig ist. In diesem Fall erhöht die Verwendung größerer oder zusätzlicher Wände die Haftung und macht den Ast stabiler."
+
+msgctxt "support_wall_thickness description"
+msgid "The thickness the walls with which to surround support infill. Adding a wall can make support print more reliably and can support overhangs better, but increases print time and material used."
+msgstr "Die Stärke der Wände, mit denen die Stützfüllung umgeben wird. Das Hinzufügen einer Wand kann den Druck der Stützstrukturen zuverlässiger machen und Überhänge besser stützen, allerdings steigen dadurch Druckzeit und Materialverbrauch."
+
+msgctxt "support_brim_width description"
+msgid "The width of the brim to print inside the support, on the first layer. A larger brim enhances adhesion to the build plate, at the cost of some extra material."
+msgstr "Die Breite des Brims, der innerhalb der Stützstruktur auf der ersten Schicht gedruckt wird. Ein größerer Brim erhöht die Haftung auf der Bauplatte, allerdings wird auch etwas mehr Material verbraucht."
+
+msgctxt "support_base_inside_width description"
+msgid "The width of the inside support base. Increasing this value will result in a sturdier support. If this setting is too low, the supports will not have a sturdy inside base."
+msgstr "Die Breite der inneren Stützbasis. Ein höherer Wert führt zu einer stabileren Stützstruktur. Wenn dieser Wert zu niedrig ist, erhalten die stützenden Elemente keine stabile Innenbasis."
+
+msgctxt "support_base_outside_width description"
+msgid "The width of the outside support base. Increasing this value will result in a sturdier support because the base will be wider. If this setting is too low, the supports will not have a sturdy base."
+msgstr "Die Breite der äußeren Stützbasis. Ein höherer Wert führt zu einer stabileren Stützstruktur, da die Basis entsprechend breiter ausgeführt ist. Wenn dieser Wert zu niedrig ist, erhalten die stützenden Elemente keine stabile Basis."
+
+msgctxt "support_base_width description"
+msgid "The width of the support base. Increasing this value will result in a sturdier support because the base will be wider. If this setting is too low, the supports will not have a sturdy base."
+msgstr "Die Breite der Stützbasis. Ein höherer Wert führt zu einer stabileren Stützstruktur, da die Basis entsprechend breiter ausgeführt ist. Wenn dieser Wert zu niedrig ist, erhalten die stützenden Elemente keine stabile Basis."
+
+msgctxt "top_bottom_skin_merge_distance label"
+msgid "Top/Bottom/Skin Merge Distance"
+msgstr "Zusammenführungsabstand oben/unten/Haut"
+
+msgctxt "minimum_infill_line_length description"
+msgid "When an infill area generates lines with a total length lower than this value, they will be discarded to avoid printing lots of tiny useless lines. It can help reduce travel moves, retractions and unretractions."
+msgstr "Wenn ein Füllbereich Linien erzeugt, deren Gesamtlänge unter diesem Wert liegt, werden diese verworfen, um nicht unnötig viele winzige, nutzlose Linien zu drucken. Dies kann helfen, Fahrbewegungen sowie Ein- und Ausfahrvorgänge zu reduzieren."

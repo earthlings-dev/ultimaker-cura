@@ -3,8 +3,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-11-03 09:09+0100\n"
-"PO-Revision-Date: 2025-10-06 13:55+0000\n"
+"POT-Creation-Date: 2026-09-16 16:53+0200\n"
+"PO-Revision-Date: 2026-10-19 08:36+0000\n"
 "Last-Translator: h1data <h1data@users.noreply.github.com>\n"
 "Language-Team: Japanese <https://github.com/h1data/Cura/wiki>\n"
 "Language: ja_JP\n"
@@ -12,6 +12,10 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+
+msgctxt "@label"
+msgid "%"
+msgstr "%"
 
 msgctxt "@info 'width', 'depth' and 'height' are variable names that must NOT be translated; just translate the format of ##x##x## mm."
 msgid "%(width).1f x %(depth).1f x %(height).1f mm"
@@ -111,7 +115,7 @@ msgctxt "@action:inmenu menubar:edit"
 msgid "&Redo"
 msgstr "やり直し(&R)"
 
-msgctxt "@title:menu menubar:file"
+msgctxt "@action:inmenu menubar:file"
 msgid "&Save Project..."
 msgstr "プロジェクトを保存(&S)..."
 
@@ -139,15 +143,13 @@ msgctxt "@label"
 msgid "*) You will need to restart the application for these changes to have effect."
 msgstr "*) これらの設定を有効にするにはアプリケーションの再起動が必要です。"
 
+msgctxt "@label"
+msgid "*User Adjusted"
+msgstr "* ユーザーによる変更"
+
 msgctxt "@text"
-msgid ""
-"- Add material profiles and plug-ins from the Marketplace\n"
-"- Back-up and sync your material profiles and plug-ins\n"
-"- Share ideas and get help from 48,000+ users in the UltiMaker community"
-msgstr ""
-"- マーケットプレイスから材料プロファイルとプラグインを追加\n"
-"- 材料プロファイルとプラグインのバックアップと同期\n"
-"- UltiMakerコミュニティで48,000人以上のユーザーとアイデアを共有したりアドバイスをもらったりしましょう"
+msgid "- Add material profiles and plug-ins from the Marketplace<br/>- Back-up and sync your material profiles and plug-ins<br/>- Share ideas and get help from 48,000+ users in the UltiMaker community"
+msgstr "- マーケットプレイスから材料プロファイルとプラグインを追加<br/>- 材料プロファイルとプラグインのバックアップと同期<br/>- UltiMakerコミュニティで48,000人以上のユーザーとアイデアを共有したりアドバイスをもらったりしましょう"
 
 msgctxt "@heading"
 msgid "-- incomplete --"
@@ -183,11 +185,11 @@ msgstr "3MFリーダー"
 
 msgctxt "name"
 msgid "3MF Writer"
-msgstr "3MFリーダー"
+msgstr "3MFライター"
 
 msgctxt "@error:zip"
 msgid "3MF Writer plug-in is corrupt."
-msgstr "3MFリーダーのプラグインが破損しています。"
+msgstr "3MFライターのプラグインが破損しています。"
 
 msgctxt "@item:inlistbox"
 msgid "3MF file"
@@ -201,6 +203,10 @@ msgctxt "@info, %1 is the name of the custom profile"
 msgid "<b>%1</b> custom profile is overriding some settings."
 msgstr "<b>%1</b>カスタムプロファイルが一部の設定を上書き中です。"
 
+msgctxt "@label"
+msgid "<b>Enable auto-support</b>"
+msgstr "<b>自動サポートを有効化</b>"
+
 msgctxt "@label %i will be replaced with a profile name"
 msgid "<b>Only user changed settings will be saved in the custom profile.</b><br/>For materials that support it, the new custom profile will inherit properties from <b>%1</b>."
 msgstr "<b>ユーザーが変更した設定のみがカスタムプロファイルに保存されます。</b><br/>その設定に対応する材料の場合、新しいカスタムプロファイルは <b>%1</b>からプロパティを継承します。"
@@ -209,9 +215,13 @@ msgctxt "@message"
 msgid "<html>At least one extruder remains unused in this print:"
 msgstr "<html>1つ以上のエクストルーダーがプリントに使用されません:"
 
+msgctxt "@label"
+msgid "<html>The pattern of the infill material of the print:<ul><li>For quick prints of non-functional models, choose Line, Zig Zag or Lightning infill.</li><li>For functional parts not subjected to a lot of stress we recommend Grid, Triangle, or Tri-Hexagon.</li><li>For functional 3D prints requiring high strength in multiple directions use Honeycomb, Cubic, Cubic Subdivision, Quarter Cubic, Octet, Gyroid, and Octagon.</li></ul>⚠ Grid, Triangle, and Cubic infill patterns contain intersecting lines, that may cause your nozzle to bump into printed lines, and your printer to vibrate. Use with caution.</html>"
+msgstr "<html>インフィル材料印刷のパターンです。<ul><li>機能的モデルではない短時間のプリントには、ライン、ジグザグ、またはライトニングのインフィルを選択します。</li><li>強い負荷を伴わない機能的部品には、グリッド、トライアングル、トライヘキサゴンを推奨します。</li><li>複数の方向に対して高い強度が求められる機能的3Dプリントには、ハニカム構造、キュービック、キュービックサブディビジョン、クォーターキュービック、オクテット、ジャイロイド、およびオクタゴンを使用してください。</li></ul>⚠ グリッド、トライアングル、およびキュービックのインフィルパターンには交差するラインを含み、ノズルがプリントされたラインとの衝突を起こしたり、プリンターが振動したりする場合がありますのでご注意ください。</html>"
+
 msgctxt "@message"
 msgid "<html>Unable to slice because there are objects associated with at least one disabled extruder:"
-msgstr ""
+msgstr "<html>オブジェクトが最低1つの無効なエクストルーダーに関連付けられているため、スライスを実行できません:"
 
 msgctxt "@label OpenGL renderer"
 msgid "<li>OpenGL Renderer: {renderer}</li>"
@@ -250,20 +260,16 @@ msgstr ""
 "                "
 
 msgctxt "@info:status"
-msgid ""
-"<p>One or more 3D models may not print optimally due to the model size and material configuration:</p>\n"
-"<p>{model_names}</p>\n"
-"<p>Find out how to ensure the best possible print quality and reliability.</p>\n"
-"<p><a href=\"https://ultimaker.com/3D-model-assistant\">View print quality guide</a></p>"
-msgstr ""
-"<p>モデルのサイズおよび材料の構成により、いくつかの3Dモデルの印刷は最適化されません。:</p>\n"
-"<p>{model_names}</p>\n"
-"<p>可能な限り最高の品質と確実な印刷を実現する方法をご覧ください。</p>\n"
-"<p><a href=\"https://ultimaker.com/3D-model-assistant\">印字品質ガイドを見る</a></p>"
+msgid "<p>One or more 3D models may not print optimally due to the model shape and missing support:</p><p>{model_names}</p><p>Enable auto-support or paint on support for better print quality and reliability.</p><p><a href=\"https://support.ultimaker.com/s/article/1667417606331\">View support settings guide</a></p>"
+msgstr "<p>3Dモデルの形状とサポートの不足により、1つ以上のモデルが適切に印刷されない可能性があります:</p><p>{model_names}</p><p>より高い品質と信頼性のため、自動サポートを有効にするか、ペイントでサポートする箇所を指定してください。</p><p><a href=\"https://support.ultimaker.com/s/article/1667417606331\">サポート設定ガイドを参照</a>（英語）</p>"
+
+msgctxt "@info:status"
+msgid "<p>One or more 3D models may not print optimally due to the model size and material configuration:</p><p>{model_names}</p><p>Find out how to ensure the best possible print quality and reliability.</p><p><a href=\"https://support.ultimaker.com/s/article/1667337573434\">View print quality guide</a></p>"
+msgstr "<p>モデルのサイズと材料設定により、1つ以上の3Dモデルが適切に印刷されない可能性があります:</p><p>{model_names}</p><p>可能な限り最高の印刷品質と信頼性を得るため調整してください。</p><p><a href=\"https://support.ultimaker.com/s/article/1667337573434\">印刷品質ガイド</a>（英語）</p>"
 
 msgctxt "@label"
 msgid "A USB print is in progress, closing Cura will stop this print. Are you sure?"
-msgstr "USBプリントを実行しています。Cura を閉じるとこのプリントも停止します。実行しますか？"
+msgstr "USBプリントを実行しています。Curaを終了するとこのプリントも停止します。実行しますか？"
 
 msgctxt "info:status"
 msgid "A cloud connection is not available for a printer"
@@ -286,6 +292,10 @@ msgctxt "name"
 msgid "AMF Reader"
 msgstr "AMFリーダー"
 
+msgctxt "@action:button"
+msgid "Abort"
+msgstr "中止"
+
 msgctxt "@label"
 msgid "Abort"
 msgstr "中止"
@@ -297,6 +307,10 @@ msgstr "プリント中止"
 msgctxt "@window:title"
 msgid "Abort print"
 msgstr "プリント中止"
+
+msgctxt "@action:label"
+msgid "Abort upload"
+msgstr "アップロード中止"
 
 msgctxt "@label:status"
 msgid "Aborted"
@@ -380,7 +394,7 @@ msgstr "スクリプトを追加"
 
 msgctxt "@option:check"
 msgid "Add icon to system tray (* restart required)"
-msgstr "システムトレイにアイコンを追加 (* 再起動が必要)"
+msgstr "システムトレイにアイコンを追加（* 再起動が必要）"
 
 msgctxt "@button"
 msgid "Add local printer"
@@ -418,6 +432,10 @@ msgctxt "@button"
 msgid "Add printer manually"
 msgstr "手動でプリンターを追加"
 
+msgctxt "@action:menu"
+msgid "Add to visible settings"
+msgstr "表示設定に追加"
+
 msgctxt "info:status Filled in with printer name and printer model."
 msgid "Adding printer {name} ({model}) from your account"
 msgstr "アカウントからプリンター{name}（{model}）を追加しています"
@@ -440,15 +458,15 @@ msgstr "プリントのインフィルの密度を調整します。"
 
 msgctxt "support_type description"
 msgid "Adjusts the placement of the support structures. The placement can be set to touching build plate or everywhere. When set to everywhere the support structures will also be printed on the model."
-msgstr "サポート材の配置を調整します。配置はTouching BuildplateまたはEveryWhereに設定できます。EveryWhereに設定した場合、サポート材がモデルの上にもプリントされます。"
+msgstr "サポート材の配置を調整します。配置は「ビルドプレートにタッチ」または「全対象」に設定できます。全対象に設定した場合、サポート材がモデルの上にもプリントされます。"
 
 msgctxt "@label Header for list of settings."
 msgid "Affected By"
-msgstr "次によって影響を受ける"
+msgstr "以下の設定により影響を受ける"
 
 msgctxt "@label Header for list of settings."
 msgid "Affects"
-msgstr "影響"
+msgstr "以下の設定に影響"
 
 msgctxt "@button"
 msgid "Agree"
@@ -498,9 +516,17 @@ msgctxt "@option:discardOrKeep"
 msgid "Always transfer changed settings to new profile"
 msgstr "常に変更した設定を新しいプロファイルに送信する"
 
+msgctxt "@option:check"
+msgid "Always use the same default locations for opening and saving files"
+msgstr "ファイルの読み込み・保存で常にそれぞれ既定の場所を使用"
+
 msgctxt "@info:tooltip"
 msgid "An model may appear extremely small if its unit is for example in meters rather than millimeters. Should these models be scaled up?"
 msgstr "単位がミリメートルではなくメートルの場合、モデルが極端に小さくなる場合があります。この場合にモデルを拡大するかどうかを選択します。"
+
+msgctxt "@label"
+msgid "Angle Threshold"
+msgstr "角度しきい値"
 
 msgctxt "annealing intent label"
 msgid "Annealing"
@@ -528,7 +554,7 @@ msgstr "クラウドプリンティングの準備はできていますか？"
 
 msgctxt "@label %1 is the name of a print job."
 msgid "Are you sure you want to abort %1?"
-msgstr "%1 を中止してよろしいですか？"
+msgstr "%1を中止してよろしいですか？"
 
 msgctxt "@label"
 msgid "Are you sure you want to abort the print?"
@@ -536,7 +562,7 @@ msgstr "本当にプリントを中止してもよろしいですか？"
 
 msgctxt "@label %1 is the name of a print job."
 msgid "Are you sure you want to delete %1?"
-msgstr "%1 を削除しますか？"
+msgstr "%1を削除しますか？"
 
 msgctxt "@dialog:info"
 msgid "Are you sure you want to delete this backup? This cannot be undone."
@@ -548,7 +574,7 @@ msgstr "%1を終了しますか？"
 
 msgctxt "@label %1 is the name of a print job."
 msgid "Are you sure you want to move %1 to the top of the queue?"
-msgstr "%1 をキューの最上位に移動しますか？"
+msgstr "%1をキューの最上位に移動しますか？"
 
 msgctxt "@message {printer_name} is replaced with the name of the printer"
 msgid "Are you sure you want to remove {printer_name} temporarily?"
@@ -560,11 +586,11 @@ msgstr "新しいプロジェクトを開始しますか？この操作により
 
 msgctxt "@label (%1 is object name)"
 msgid "Are you sure you wish to remove %1? This cannot be undone!"
-msgstr "%1を取り外しますか？この操作は取り消しできません。"
+msgstr "%1を削除してもよろしいですか？この操作は元に戻せません。"
 
 msgctxt "@label {0} is the name of a printer that's about to be deleted."
 msgid "Are you sure you wish to remove {0}? This cannot be undone!"
-msgstr "{0}を取り除いてもよろしいですか？この操作は元に戻せません。"
+msgstr "{0}を削除してもよろしいですか？この操作は元に戻せません。"
 
 msgctxt "@action:inmenu menubar:edit"
 msgid "Arrange All Models"
@@ -582,9 +608,21 @@ msgctxt "@label:button"
 msgid "Ask a question"
 msgstr "質問をする"
 
+msgctxt "@menuitem"
+msgid "Auto"
+msgstr "自動"
+
 msgctxt "@checkbox:description"
 msgid "Auto Backup"
 msgstr "自動バックアップ"
+
+msgctxt "@label"
+msgid "Auto-Support"
+msgstr "自動サポート"
+
+msgctxt "@label"
+msgid "Auto-Support Overhang"
+msgstr "自動サポートオーバーハング"
 
 msgctxt "@checkbox:description"
 msgid "Automatically create a backup each day that Cura is started."
@@ -600,7 +638,7 @@ msgstr "自動でモデルをビルドプレート上に配置"
 
 msgctxt "@label"
 msgid "Automatically enable the required extruder(s)"
-msgstr ""
+msgstr "必須エクストルーダーを自動的に有効化"
 
 msgctxt "@action:button"
 msgid "Automatically upgrade Firmware"
@@ -648,7 +686,7 @@ msgstr "材料設定とプラグインのバックアップと同期"
 
 msgctxt "@description"
 msgid "Backup and synchronize your Cura settings."
-msgstr "Cura のバックアップおよび同期を設定します。"
+msgstr "Curaのバックアップおよび同期を設定します。"
 
 msgctxt "@info:title"
 msgid "Backups"
@@ -669,6 +707,10 @@ msgstr "ボトムビュー"
 msgctxt "@label"
 msgid "Brand"
 msgstr "ブランド"
+
+msgctxt "@action:button"
+msgid "Browse"
+msgstr "参照"
 
 msgctxt "@label"
 msgid "Brush Shape"
@@ -788,11 +830,15 @@ msgstr "有効なポストプロセッシングスクリプトを変更します
 
 msgctxt "@label"
 msgid "Change material %1 from %2 to %3."
-msgstr "材料 %1 を %2 から %3 に変更します。"
+msgstr "材料%1を%2から%3に変更します。"
 
 msgctxt "@label"
 msgid "Change print core %1 from %2 to %3."
-msgstr "プリントコア %1 を %2 から %3 に変更します。"
+msgstr "プリントコア%1を%2から%3に変更します。"
+
+msgctxt "@label:category menu label"
+msgid "Changed settings"
+msgstr "変更された設定"
 
 msgctxt "@info:title"
 msgid "Changes detected from your UltiMaker account"
@@ -827,18 +873,8 @@ msgid "Checks models and print configuration for possible printing issues and gi
 msgstr "プリント問題の可能性のあるモデルをプリント構成を確認し、解決案を提示してください。"
 
 msgctxt "@label"
-msgid ""
-"Chooses between the techniques available to generate support. \n"
-"\n"
-"\"Normal\" support creates a support structure directly below the overhanging parts and drops those areas straight down. \n"
-"\n"
-"\"Tree\" support creates branches towards the overhanging areas that support the model on the tips of those branches, and allows the branches to crawl around the model to support it from the build plate as much as possible."
-msgstr ""
-"サポート生成に利用する方式を選択します。\n"
-"\n"
-"「標準」サポートはサポート構造をオーバーハング部品のすぐ下に作成し、そのエリアを真下に生成します。\n"
-"\n"
-"「ツリー」サポートはオーバーハングエリアに向かって枝を作成し、モデルを枝の先端で支えます。枝をモデルのまわりにはわせて、できる限りビルドプレートから支えます。"
+msgid "Chooses between the techniques available to generate support.<br/><br/>\"Normal\" support creates a support structure directly below the overhanging parts and drops those areas straight down.<br/><br/>\"Tree\" support creates branches towards the overhanging areas that support the model on the tips of those branches, and allows the branches to crawl around the model to support it from the build plate as much as possible."
+msgstr "サポート生成に利用する方式を選択します。<br/><br/>「標準」サポートはサポート構造をオーバーハング部品のすぐ下に作成し、そのエリアを真下に生成します。<br/><br/>「ツリー」サポートはオーバーハングエリアに向かって枝を作成し、モデルを枝の先端で支えます。枝をモデルのまわりにはわせて、できる限りビルドプレートから支えます。"
 
 msgctxt "@action:button"
 msgid "Circle"
@@ -854,7 +890,7 @@ msgstr "すべて消去"
 
 msgctxt "@option:check"
 msgid "Clear buildplate before loading model into the single instance"
-msgstr "モデルを単一のインスタンスにロードする前にビルドプレートをクリア"
+msgstr "単一のインスタンスでモデルをロードする前にビルドプレートをクリア"
 
 msgctxt "@text"
 msgid "Click the export material archive button."
@@ -962,6 +998,10 @@ msgstr "グループの設定"
 
 msgctxt "@action:menu"
 msgid "Configure setting visibility..."
+msgstr "表示項目設定..."
+
+msgctxt "@action:menu"
+msgid "Configure visible settings..."
 msgstr "表示項目設定..."
 
 msgctxt "@title:window"
@@ -1105,7 +1145,7 @@ msgid ""
 "Couldn't start EnginePlugin: {self._plugin_id}\n"
 "Operating system is blocking it (antivirus?)"
 msgstr ""
-"EnginePluginを開始できませんでした：{self._plugin_id}\n"
+"EnginePluginを開始できませんでした: {self._plugin_id}\n"
 "OSによりブロックされています（ウイルス対策？）"
 
 msgctxt "@info:plugin_failed"
@@ -1166,7 +1206,7 @@ msgstr "バックアップを作成しています..."
 
 msgctxt "@item:inlistbox"
 msgid "Cura 15.04 profiles"
-msgstr "Cura 15.04 プロファイル"
+msgstr "Cura 15.04プロファイル"
 
 msgctxt "@title:window"
 msgid "Cura Backups"
@@ -1194,7 +1234,7 @@ msgstr "Curaプロジェクト3MFファイル"
 
 msgctxt "@backuplist:label"
 msgid "Cura Version"
-msgstr "Cura バージョン"
+msgstr "Curaのバージョン"
 
 msgctxt "@title:window"
 msgid "Cura can't start"
@@ -1205,12 +1245,8 @@ msgid "Cura has detected material profiles that were not yet installed on the ho
 msgstr "Curaはグループ{0}のホストプリンターにまだインストールされていない材料プロフィールを検出しました。"
 
 msgctxt "@info:credit"
-msgid ""
-"Cura is developed by UltiMaker in cooperation with the community.\n"
-"Cura proudly uses the following open source projects:"
-msgstr ""
-"CuraはUltiMakerおよびコミュニティの協力によって開発されています。\n"
-"Curaは以下の素晴らしいオープンソースプロジェクトを使用しています:"
+msgid "Cura is developed by UltiMaker in cooperation with the community.<br/>Cura proudly uses the following open source projects:"
+msgstr "CuraはUltiMakerおよびコミュニティの協力によって開発されています。<br/>Curaは以下の素晴らしいオープンソースプロジェクトを使用しています:"
 
 msgctxt "@label"
 msgid "Cura language"
@@ -1311,6 +1347,14 @@ msgstr "プロジェクトファイルを開く際のデフォルト機能"
 msgctxt "@window:text"
 msgid "Default behavior when opening a project file: "
 msgstr "プロジェクトファイル読み込み時のデフォルト動作: "
+
+msgctxt "@window:text"
+msgid "Default file load location:"
+msgstr "既定のファイル読み込み先:"
+
+msgctxt "@window:text"
+msgid "Default file save location:"
+msgstr "既定のファイル保存先:"
 
 msgctxt "@action:button"
 msgid "Defaults"
@@ -1424,10 +1468,6 @@ msgctxt "@action:label"
 msgid "Don't show project summary on save again"
 msgstr "保存時にプロジェクトの概要を表示しない"
 
-msgctxt "@action:menu"
-msgid "Don't show this setting"
-msgstr "この設定を表示しない"
-
 msgctxt "@label"
 msgid "Don't support overlaps"
 msgstr "オーバーラップをサポートしない"
@@ -1492,6 +1532,10 @@ msgctxt "@button"
 msgid "Enable"
 msgstr "有効にする"
 
+msgctxt "@button"
+msgid "Enable Auto-Support"
+msgstr "自動サポートを有効化"
+
 msgctxt "@action:inmenu"
 msgid "Enable Extruder"
 msgstr "エクストルーダーを有効にする"
@@ -1502,11 +1546,11 @@ msgstr "USB接続によるプリントを有効（* 再起動が必要）"
 
 msgctxt "@label"
 msgid "Enable printing a brim or raft. This will add a flat area around or under your object which is easy to cut off afterwards. Disabling it results in a skirt around object by default."
-msgstr "ブリムまたはラフトの印刷を有効にできます。これにより、オブジェクトの周囲または下に平らな部分が追加され、後で簡単に切り取ることができます。無効にすると、デフォルトでオブジェクトの周囲にスカートが形成されます。"
+msgstr "ブリムおよびラフトの印刷を有効にします。これにより、オブジェクトの周囲または下に平らな部分が追加され、後で簡単に切り取ることができます。無効にすると、デフォルトでオブジェクトの周囲にスカートが形成されます。"
 
 msgctxt "@button"
 msgid "Enable required extruder(s)"
-msgstr ""
+msgstr "必須エクストルーダーを有効化"
 
 msgctxt "@label"
 msgid "Enabled"
@@ -1656,6 +1700,10 @@ msgctxt "@info:title"
 msgid "Extruder(s) Disabled"
 msgstr "エクストルーダーを無効にしました"
 
+msgctxt "@action:button"
+msgid "Face"
+msgstr "表面"
+
 msgctxt "@label:status"
 msgid "Failed"
 msgstr "失敗"
@@ -1682,7 +1730,7 @@ msgstr "材料のエクスポートに失敗しました <filename>%1</filename>
 
 msgctxt "@info:status Don't translate the XML tags <filename> or <message>!"
 msgid "Failed to export profile to <filename>{0}</filename>: <message>{1}</message>"
-msgstr "<filename>{0}</filename>にプロファイルを書き出すのに失敗しました: <message>{1}</message>"
+msgstr "<filename>{0}</filename>へのプロファイル書き出しに失敗しました: <message>{1}</message>"
 
 msgctxt "@info:status Don't translate the XML tag <filename>!"
 msgid "Failed to export profile to <filename>{0}</filename>: Writer plugin reported failure."
@@ -1690,15 +1738,15 @@ msgstr "<filename>{0}</filename>にプロファイルを書き出すことに失
 
 msgctxt "@info:status Don't translate the XML tag <filename>!"
 msgid "Failed to import profile from <filename>{0}</filename>:"
-msgstr "<filename>{0}</filename>からプロファイルのインポートに失敗しました:"
+msgstr "<filename>{0}</filename>からのプロファイル読み込みに失敗しました:"
 
 msgctxt "@info:status Don't translate the XML tags <filename>!"
 msgid "Failed to import profile from <filename>{0}</filename>:"
-msgstr "<filename>{0}</filename>からプロファイルのインポートに失敗しました:"
+msgstr "<filename>{0}</filename>からのプロファイル読み込みに失敗しました:"
 
 msgctxt "@info:status Don't translate the XML tags <filename>!"
 msgid "Failed to import profile from <filename>{0}</filename>: {1}"
-msgstr "<filename>{0}</filename>からプロファイルのインポートに失敗しました:{1}"
+msgstr "<filename>{0}</filename>からのプロファイル読み込みに失敗しました: {1}"
 
 msgctxt "@button"
 msgid "Failed to load packages:"
@@ -1714,7 +1762,7 @@ msgstr "材料アーカイブの保存に失敗しました"
 
 msgctxt "@info:status"
 msgid "Failed writing to specific cloud printer: {0} not in remote clusters."
-msgstr "特定のクラウドプリンターへの書き込みに失敗しました:{0} はリモートクラスターにありません。"
+msgstr "特定のクラウドプリンターへの書き込みに失敗しました: {0} はリモートクラスターにありません。"
 
 msgctxt "@label:category menu label"
 msgid "Favorites"
@@ -1739,6 +1787,10 @@ msgstr "フィラメントの重さ"
 msgctxt "@title:window"
 msgid "File Already Exists"
 msgstr "すでに存在するファイルです"
+
+msgctxt "@info:title"
+msgid "File Not Found"
+msgstr "ファイルが見つかりません"
 
 msgctxt "@info:title"
 msgid "File Saved"
@@ -1770,7 +1822,7 @@ msgstr "終了"
 
 msgctxt "@label:status"
 msgid "Finishes %1 at %2"
-msgstr "%1 を %2 に終了します"
+msgstr "%1は%2に終了します"
 
 msgctxt "@title:window"
 msgid "Firmware Update"
@@ -1830,7 +1882,7 @@ msgstr "モデルツールハンドルのY軸を反転（* 再起動が必要）
 
 msgctxt "@label:listbox"
 msgid "Flow"
-msgstr "フロー"
+msgstr "流量"
 
 msgctxt "@text In the UI this is followed by a list of steps the user needs to take."
 msgid "Follow the following steps to load the new material profiles to your printer."
@@ -1846,7 +1898,7 @@ msgstr "簡単な数ステップの手順に従うことで、すべての材料
 
 msgctxt "@label"
 msgid "For every position; insert a piece of paper under the nozzle and adjust the print build plate height. The print build plate height is right when the paper is slightly gripped by the tip of the nozzle."
-msgstr "すべてのポジションに。"
+msgstr "すべての地点に対して、紙1枚をノズルの下に敷いてビルドプレートの高さを調整します。紙がビルドプレートとノズルの先端との間でわずかに挟まる時、正しい高さになります。"
 
 msgctxt "@info:tooltip"
 msgid "For lithophanes a simple logarithmic model for translucency is available. For height maps the pixel values correspond to heights linearly."
@@ -1854,11 +1906,15 @@ msgstr "リトフェインの場合、半透明性を示す単純な対数モデ
 
 msgctxt "@info:tooltip"
 msgid "For lithophanes dark pixels should correspond to thicker locations in order to block more light coming through. For height maps lighter pixels signify higher terrain, so lighter pixels should correspond to thicker locations in the generated 3D model."
-msgstr "リトフェインの場合、暗いピクセルはより多くの光を通すために厚い場所に対応する必要があります。高さマップの場合、明るいピクセルは高い地形を表しているため、明るいピクセルは生成された3Dモデルの厚い位置に対応する必要があります。"
+msgstr "リトフェインの場合、暗いピクセルはより多くの光を通すため厚い場所に対応する必要があります。高さマップの場合、明るいピクセルは高い地形を表しているため、明るいピクセルは生成された3Dモデルの厚い位置に対応する必要があります。"
 
 msgctxt "@option:check"
 msgid "Force layer view compatibility mode (* restart required)"
 msgstr "レイヤービュー互換モードを強制（* 再起動が必要）"
+
+msgctxt "@action:inmenu menubar:file"
+msgid "From Disk"
+msgstr "ディスクから"
 
 msgid "FreeCAD trackpad"
 msgstr "FreeCADトラックパッド"
@@ -1905,7 +1961,7 @@ msgstr "GCodeGzWriterはテキストモードをサポートしていません�
 
 msgctxt "@error:not supported"
 msgid "GCodeWriter does not support non-text mode."
-msgstr "GCodeWriterは非テキストモードはサポートしていません。"
+msgstr "GCodeWriterは非テキストモードをサポートしていません。"
 
 msgctxt "@item:inlistbox"
 msgid "GIF Image"
@@ -1986,10 +2042,6 @@ msgstr "接続されているすべてのプリンターを非表示にする"
 msgctxt "@action:button"
 msgid "Hide settings"
 msgstr "設定を非表示にする"
-
-msgctxt "@action:menu"
-msgid "Hide this setting"
-msgstr "この設定を非表示にする"
 
 msgctxt "@info:tooltip"
 msgid "Highlight missing or extraneous surfaces of the model using warning signs. The toolpaths will often be missing parts of the intended geometry."
@@ -2115,13 +2167,21 @@ msgctxt "@info:progress"
 msgid "Initializing machine manager..."
 msgstr "プリンターマネージャーを初期化中..."
 
-msgctxt "@label"
-msgid "Inner Wall"
-msgstr "インナーウォール"
-
 msgctxt "@tooltip"
 msgid "Inner Walls"
-msgstr "インナーウォール"
+msgstr "内側ウォール"
+
+msgctxt "@label"
+msgid "Inner wall"
+msgstr "内側ウォール"
+
+msgctxt "@label"
+msgid "Inner wall - Bridging"
+msgstr "内側ウォール - ブリッジ"
+
+msgctxt "@label"
+msgid "Inner wall - Overhanging"
+msgstr "内側ウォール - オーバーハング"
 
 msgctxt "@text"
 msgid "Insert the USB stick into your printer and launch the procedure to load new material profiles."
@@ -2239,10 +2299,6 @@ msgctxt "@action:button"
 msgid "Keep printer configurations"
 msgstr "プリンターの構成を維持"
 
-msgctxt "@action:menu"
-msgid "Keep this setting visible"
-msgstr "常に見えるように設定する"
-
 msgctxt "@label The argument is a timestamp"
 msgid "Last update: %1"
 msgstr "最終更新：%1"
@@ -2337,7 +2393,7 @@ msgstr "線形"
 
 msgctxt "@label"
 msgid "Load %3 as material %1 (This cannot be overridden)."
-msgstr "%3 を 材料 %1 にロードします（これは上書きできません）。"
+msgstr "%3を材料%1にロードします。（これは上書きされません）"
 
 msgctxt "@button"
 msgid "Load more"
@@ -2353,7 +2409,7 @@ msgstr "プロジェクトを読み込むとビルドプレートにあるすべ
 
 msgctxt "@label"
 msgid "Loading available configurations from the printer..."
-msgstr "プリンターから利用可能な構成を読み込んでいます..."
+msgstr "プリンターから利用可能な構成を読み込み中..."
 
 msgctxt "@info:progress"
 msgid "Loading interface..."
@@ -2405,7 +2461,7 @@ msgstr "プリンターの設定アクション"
 
 msgctxt "@backuplist:label"
 msgid "Machines"
-msgstr "プリンタ"
+msgstr "プリンター"
 
 msgctxt "@text"
 msgid "Make sure all your printers are turned ON and connected to Digital Factory."
@@ -2413,7 +2469,7 @@ msgstr "すべてのプリンターの電源が入っていて、Digital Factory
 
 msgctxt "@info:generic"
 msgid "Make sure the g-code is suitable for your printer and printer configuration before sending the file to it. The g-code representation may not be accurate."
-msgstr "データファイルを送信する前に、プリンターとプリンターの構成設定にそのG-codeが適応しているか確認してください。G-codeの表示が適切でない場合があります。"
+msgstr "データファイルを送信する前に、プリンターとプリンターの構成設定にそのG-codeが適応しているか確認してください。G-codeの表示が適切ではない場合があります。"
 
 msgctxt "@item:inlistbox"
 msgid "Makerbot Printfile"
@@ -2694,7 +2750,7 @@ msgstr "新しいUltiMakerプリンターは、Digital Factoryに接続してリ
 
 msgctxt "@info Don't translate {machine_name}, since it gets replaced by a printer name!"
 msgid "New features or bug-fixes may be available for your {machine_name}! If you haven't done so already, it is recommended to update the firmware on your printer to version {latest_version}."
-msgstr "お使いの{machine_name}について新機能またはバグ修正が利用できる可能性があります。まだ最新のバージョンでない場合は、プリンターのファームウェアをバージョン{latest_version}に更新することを推奨します。"
+msgstr "お使いの{machine_name}について新機能またはバグ修正を利用できる場合があります。まだ最新のバージョンでない場合は、プリンターのファームウェアをバージョン{latest_version}に更新することを推奨します。"
 
 msgctxt "@action:button"
 msgid "New materials installed"
@@ -2767,11 +2823,15 @@ msgstr "アカウントにプリンターが見つかりませんか？"
 
 msgctxt "@message:text %1 is the name the printer uses for 'nozzle'."
 msgid "No profiles are available for the selected material/%1 configuration. Please change your configuration."
-msgstr "選択した/%1材料の設定で利用可能なプロファイルがありません。設定を変更してください。"
+msgstr "選択した材料および%1の設定に利用可能なプロファイルがありません。設定を変更してください。"
 
 msgctxt "@message"
 msgid "No results found with current filter"
 msgstr "現在のフィルターでは、結果が見つかりません"
+
+msgctxt "@info:status"
+msgid "No settings have been changed from the active profile defaults."
+msgstr "どの設定もアクティブなプロファイルの既定値から変更されていません。"
 
 msgctxt "@label"
 msgid "No specific value has been set"
@@ -2883,7 +2943,7 @@ msgstr "G-codeは一度に1つしか読み込めません。{0}の取り込み�
 
 msgctxt "@message"
 msgid "Oops! We encountered an unexpected error during your slicing process. Rest assured, we've automatically received the crash logs for analysis, if you have not disabled data sharing in your preferences. To assist us further, consider sharing your project details on our issue tracker."
-msgstr "申し訳ありません。スライス処理中に予期せぬエラーが発生しました。環境設定でデータ共有を無効にしていない場合は、クラッシュログを自動的に受信し分析を行います。また、Issue trackerでプロジェクトの詳細を共有いただけると助かります。"
+msgstr "申し訳ありません。スライス処理中に予期せぬエラーが発生しました。環境設定でデータ共有を無効にしていない場合は、クラッシュログは自動的に送信、分析されます。また、Issue trackerでプロジェクトの詳細を共有いただけますと助かります。"
 
 msgctxt "@action:button"
 msgid "Open"
@@ -2896,6 +2956,10 @@ msgstr "最近開いたファイルを開く(&R)"
 msgctxt "@item:inlistbox 'Open' is part of the name of this file format."
 msgid "Open Compressed Triangle Mesh"
 msgstr "圧縮トライアングルメッシュを開く"
+
+msgctxt "@action:inmenu menubar:help"
+msgid "Open Cura Log File"
+msgstr "Curaのログファイルを開く"
 
 msgctxt "@title:window"
 msgid "Open File(s)"
@@ -2985,6 +3049,18 @@ msgid "Outer Wall"
 msgstr "アウターウォール"
 
 msgctxt "@label"
+msgid "Outer wall"
+msgstr "外側ウォール"
+
+msgctxt "@label"
+msgid "Outer wall - Bridging"
+msgstr "外側ウォール - ブリッジ"
+
+msgctxt "@label"
+msgid "Outer wall - Overhanging"
+msgstr "外側ウォール - オーバーハング"
+
+msgctxt "@label"
 msgid "Overlaps with this model are not supported."
 msgstr "このモデルとの重なりはサポートされません。"
 
@@ -2994,12 +3070,16 @@ msgstr "上書き"
 
 msgctxt "@label"
 msgid "Override will use the specified settings with the existing printer configuration. This may result in a failed print."
-msgstr "上書きは、既存のプリンター構成で指定された設定を使用します。これにより、印刷が失敗する場合があります。"
+msgstr "上書きは、既存のプリンター構成で指定された設定を使用します。これにより、印刷に失敗する場合があります。"
 
 msgctxt "@label %1 is the number of settings it overrides."
 msgid "Overrides %1 setting."
 msgid_plural "Overrides %1 settings."
 msgstr[0] "%1個の設定を上書きします。"
+
+msgctxt "@label:category menu label"
+msgid "Overview"
+msgstr "全体"
 
 msgctxt "@title:menu menubar:toplevel"
 msgid "P&references"
@@ -3032,6 +3112,10 @@ msgstr "使用する材料をモデルにペイントして選択します"
 msgctxt "@item:inmenu"
 msgid "Paint view"
 msgstr "ペイントビュー"
+
+msgctxt "@label"
+msgid "Painting is not available on this device. Your graphics card or drivers do not fully support it. Updating your graphics drivers may enable this feature."
+msgstr "ペイント機能はこのデバイスで使用できません。グラフィックスカードまたはドライバーが完全に対応していません。グラフィックスドライバーを更新することで使用できる場合があります。"
 
 msgctxt "@info:status"
 msgid "Parsing G-code"
@@ -3105,16 +3189,8 @@ msgid "Please give the required permissions when authorizing this application."
 msgstr "このアプリケーションの許可において必要な権限を与えてください。"
 
 msgctxt "@info"
-msgid ""
-"Please make sure your printer has a connection:\n"
-"- Check if the printer is turned on.\n"
-"- Check if the printer is connected to the network.\n"
-"- Check if you are signed in to discover cloud-connected printers."
-msgstr ""
-"プリンターが接続されているか、以下を確認してください:\n"
-"- プリンターの電源が入っていること。\n"
-"- プリンターがネットワークに接続されていること。\n"
-"- クラウドに接続されたプリンターを検出するためにサインインしていること。"
+msgid "Please make sure your printer has a connection:<br/>- Check if the printer is turned on.<br/>- Check if the printer is connected to the network.<br/>- Check if you are signed in to discover cloud-connected printers."
+msgstr "プリンターが接続されているか、以下を確認してください：<br/>- プリンターの電源が入っていること。<br/>- プリンターがネットワークに接続されていること。<br/>- クラウドに接続されたプリンターを検出するためにサインインしていること。"
 
 msgctxt "@text"
 msgid "Please name your printer"
@@ -3147,8 +3223,8 @@ msgid ""
 "- Are not all set as modifier meshes"
 msgstr ""
 "設定を見直し、モデルが次の状態かどうかを確認してください。\n"
-"- 造形サイズに合っている\n"
-"- すべてのセットが修飾子メッシュとして設定されていない"
+"- 造形サイズに収まっているか\n"
+"- すべてが変更メッシュとして設定されていないか"
 
 msgctxt "@label"
 msgid "Please select any upgrades made to this UltiMaker Original"
@@ -3156,7 +3232,7 @@ msgstr "このUltiMaker Originalに施されたアップグレートを選択す
 
 msgctxt "@description"
 msgid "Please sign in to get verified plugins and materials for UltiMaker Cura Enterprise"
-msgstr "UltiMaker Cura Enterprise用の検証済みプラグインおよび材料を入手するにはサインインしてください。"
+msgstr "UltiMaker Cura Enterprise用の認証済みプラグインおよび材料を入手するにはサインインしてください。"
 
 msgctxt "@info:tooltip"
 msgid "Please sign in to your UltiMaker account to allow sending non-anonymous data."
@@ -3228,7 +3304,7 @@ msgstr "ステージの準備"
 
 msgctxt "@label"
 msgid "Preparing model for painting..."
-msgstr "ペイント用のモデルを準備中です..."
+msgstr "ペイント用のモデルを準備中..."
 
 msgctxt "@label:MonitorStatus"
 msgid "Preparing..."
@@ -3259,6 +3335,10 @@ msgid "Prime Tower"
 msgstr "プライムタワー"
 
 msgctxt "@label"
+msgid "Prime tower"
+msgstr "プライムタワー"
+
+msgctxt "@label"
 msgid "Priming"
 msgstr "事前充填"
 
@@ -3283,6 +3363,10 @@ msgctxt "@label %1 is filled in with the name of an extruder"
 msgid "Print Selected Model with %1"
 msgid_plural "Print Selected Models with %1"
 msgstr[0] "選択したモデルを%1で印刷する"
+
+msgctxt "@label"
+msgid "Print Time Estimation Factor"
+msgstr "予想プリント時間係数"
 
 msgctxt "@label"
 msgid "Print as support"
@@ -3422,7 +3506,7 @@ msgstr "プリント時間"
 
 msgctxt "@info:tooltip"
 msgid "Printing via USB-cable does not work with all printers and scanning for ports can interfere with other connected serial devices (ex: earbuds). It is no longer 'Automatically Enabled' for new Cura installations. If you wish to use USB Printing then enable it by checking the box and then restarting Cura. Please Note: USB Printing is no longer maintained. It will either work with your computer/printer combination, or it won't."
-msgstr "USBを経由したプリントはすべてのプリンターでは機能せず、ポートのスキャンはイヤホンなど他のシリアル機器と干渉する場合があります。新規にCuraをインストールする場合、この設定は「自動的に有効」にはなりません。もしUSBプリントを行いたい場合、チェックボックスを有効にしてCuraを再起動してください。ご注意：USBプリント機能は今後維持管理されません。お使いのコンピューターとプリンターの組み合わせで今後も使用できるかもしれませんし、使用できなくなる場合もあります。"
+msgstr "USBを経由したプリントはすべてのプリンターでは機能せず、ポートのスキャンはイヤホンなど他のシリアル機器と干渉する場合があります。新規にCuraをインストールする場合、この設定は「自動的に有効」にはなりません。もしUSBプリントを行いたい場合、チェックボックスを有効にしてCuraを再起動してください。ご注意：USBプリント機能は今後維持管理されません。お使いのコンピューターとプリンターの組み合わせで今後も使用できる場合がありますが、使用できなくなる場合もあります。"
 
 msgctxt "@label:MonitorStatus"
 msgid "Printing..."
@@ -3514,7 +3598,7 @@ msgstr "Cura内にモニターステージを提供します。"
 
 msgctxt "description"
 msgid "Provides a normal solid mesh view."
-msgstr "ノーマルなソリットメッシュビューを提供します。"
+msgstr "ノーマルなソリッドメッシュビューを提供します。"
 
 msgctxt "description"
 msgid "Provides a prepare stage in Cura."
@@ -3526,7 +3610,7 @@ msgstr "Cura内にプレビューステージを提供します。"
 
 msgctxt "description"
 msgid "Provides a way to change machine settings (such as build volume, nozzle size, etc.)."
-msgstr "プリンター設定を変更する方法を提供します。（印刷ボリューム、ノズルサイズなど）"
+msgstr "プリンター設定を変更する方法を提供します。（ビルドボリューム、ノズルサイズなど）"
 
 msgctxt "description"
 msgid "Provides capabilities to read and write XML-based material profiles."
@@ -3653,8 +3737,8 @@ msgid "Recommended settings (for <b>%1</b>) were altered."
 msgstr "推奨設定(<b>%1</b>)が変更されました。"
 
 msgctxt "@action:button"
-msgid "Redo Stroke"
-msgstr "描画のやり直し"
+msgid "Redo Stroke (Ctrl+Shift+L)"
+msgstr "描画をやり直し (Ctrl+Shift+L)"
 
 msgctxt "@tooltip"
 msgid "Refine seam placement by defining preferred/avoidance areas"
@@ -3707,6 +3791,10 @@ msgstr "取り外し可能なドライブアウトプットデバイスプラグ
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "削除"
+
+msgctxt "@action:menu"
+msgid "Remove from visible settings"
+msgstr "表示項目から削除"
 
 msgctxt "@action:button"
 msgid "Remove printers"
@@ -3921,6 +4009,14 @@ msgid "Select All Models"
 msgstr "全モデルを選択"
 
 msgctxt "@title:window"
+msgid "Select Default Load Folder"
+msgstr "既定の読み込み先フォルダーを選択"
+
+msgctxt "@title:window"
+msgid "Select Default Save Folder"
+msgstr "既定の保存先フォルダーを選択"
+
+msgctxt "@title:window"
 msgid "Select Printer"
 msgstr "プリンターの選択"
 
@@ -3930,7 +4026,7 @@ msgstr "このモデルをカスタマイズする設定を選択する"
 
 msgctxt "@label"
 msgid "Select a single ungrouped model to start painting"
-msgstr ""
+msgstr "ペイントを行うには、1つのグループ化されていないモデルを選択してください"
 
 msgctxt "@text"
 msgid "Select and install material profiles optimised for your UltiMaker 3D printers."
@@ -3948,9 +4044,17 @@ msgctxt "@option:check"
 msgid "Select models when loaded"
 msgstr "ロード後にモデルを選択"
 
+msgctxt "@tooltip"
+msgid "Select neighboring faces whose angle differs by no more than this value."
+msgstr "この値を超える角度にならない隣接した面を選択。"
+
 msgctxt "@action:button"
 msgid "Select settings"
 msgstr "設定を選択する"
+
+msgctxt "@tooltip"
+msgid "Select the size of the brush for painting."
+msgstr "ペイントのブラシサイズを選択。"
 
 msgctxt "@action"
 msgid "Select upgrades"
@@ -4090,7 +4194,7 @@ msgstr "レイヤーを強制的に互換モードにするかどうか"
 
 msgctxt "@info:tooltip"
 msgid "Should models be scaled to the build volume if they are too large?"
-msgstr "モデルがビルドボリュームに対して大きすぎる場合にサイズを調整するかどうか"
+msgstr "モデルが造形可能サイズに対して大きすぎる場合にサイズを調整するかどうか"
 
 msgctxt "@info:tooltip"
 msgid "Should models be selected after they are loaded?"
@@ -4098,7 +4202,7 @@ msgstr "モデルをロード後に選択するかどうか"
 
 msgctxt "@info:tooltip"
 msgid "Should models on the platform be moved down to touch the build plate?"
-msgstr "プラットフォーム上のモデルをブルドプレートに触れるまで下げるかどうか"
+msgstr "プラットフォーム上のモデルをビルドプレートに触れるまで下げるかどうか"
 
 msgctxt "@info:tooltip"
 msgid "Should models on the platform be moved so that they no longer intersect?"
@@ -4139,6 +4243,10 @@ msgstr "コンフィグレーションのフォルダーを表示"
 msgctxt "@button"
 msgid "Show Custom"
 msgstr "カスタム表示"
+
+msgctxt "@action:inmenu"
+msgid "Show File Location"
+msgstr "ファイルの場所を表示"
 
 msgctxt "@action:inmenu menubar:help"
 msgid "Show Online &Documentation"
@@ -4228,6 +4336,10 @@ msgctxt "@tooltip"
 msgid "Skirt"
 msgstr "スカート"
 
+msgctxt "@label"
+msgid "Skirt / Brim"
+msgstr "スカート・ブリム"
+
 msgctxt "@button"
 msgid "Slice"
 msgstr "スライス"
@@ -4269,14 +4381,8 @@ msgid "Solid view"
 msgstr "ソリッドビュー"
 
 msgctxt "@label"
-msgid ""
-"Some hidden settings use values different from their normal calculated value.\n"
-"\n"
-"Click to make these settings visible."
-msgstr ""
-"いくつかの非表示設定が通常の計算結果と異なる値となっています。\n"
-"\n"
-"クリックすると表示されます。"
+msgid "Some hidden settings use values different from their normal calculated value.<br/><br/>Click to make these settings visible."
+msgstr "いくつかの非表示設定が通常の計算結果と異なる値になっています。<br/><br/>クリックすると表示されます。"
 
 msgctxt "@info:status"
 msgid "Some of the packages used in the project file are currently not installed in Cura, this might produce undesirable print results. We highly recommend installing the all required packages from the Marketplace."
@@ -4291,14 +4397,8 @@ msgid "Some setting-values defined in <b>%1</b> were overridden."
 msgstr "<b>%1</b>で定義された一部の設定値が上書きされました。"
 
 msgctxt "@tooltip"
-msgid ""
-"Some setting/override values are different from the values stored in the profile.\n"
-"\n"
-"Click to open the profile manager."
-msgstr ""
-"いくつかの設定/上書きされた値はプロファイルに保存された値と異なります。\n"
-"\n"
-"クリックするとプロファイルマネージャーを開きます。"
+msgid "Some setting/override values are different from the values stored in the profile.<br/><br/>Click to open the profile manager."
+msgstr "いくつかの設定・更新された値はプロファイルに保存された値と異なります。<br/><br/>クリックするとプロファイルマネージャーを開きます。"
 
 msgctxt "@action:label"
 msgid "Some settings from current profile were overwritten."
@@ -4310,11 +4410,15 @@ msgstr "ログイン時に予期しないエラーが発生しました。やり
 
 msgctxt "@title:header"
 msgid "Something went wrong when sending the materials to the printers."
-msgstr "材料をプリンターに送信する際に問題が発生しました。"
+msgstr "材料をプリンターへ送信する際に問題が発生しました。"
 
 msgctxt "@label"
 msgid "Something went wrong..."
 msgstr "問題が発生しました..."
+
+msgctxt "@option:check"
+msgid "Sort by installed"
+msgstr "インストール状況で並び替え"
 
 msgctxt "@label:listbox"
 msgid "Speed"
@@ -4366,7 +4470,7 @@ msgstr "スライス処理の開始"
 
 msgctxt "@label"
 msgid "Starts"
-msgstr "開始"
+msgstr "開始位置"
 
 msgctxt "@text"
 msgid "Streamline your workflow and customize your UltiMaker Cura experience with plugins contributed by our amazing community of users."
@@ -4444,6 +4548,14 @@ msgctxt "@action:label"
 msgid "Support Structure"
 msgstr "サポート構造"
 
+msgctxt "@label"
+msgid "Support for the model is currently off, turn auto-support on."
+msgstr "現在、モデルのサポートが無効化されています。自動サポートを有効にしてください。"
+
+msgctxt "@label"
+msgid "Support interface"
+msgstr "サポート境界面"
+
 msgctxt "@action:button"
 msgid "Sync"
 msgstr "同期"
@@ -4503,7 +4615,7 @@ msgstr "アニーリングプロファイルは、印刷終了後にオーブン
 msgctxt "@label"
 msgid "The assigned printer, %1, requires the following configuration change:"
 msgid_plural "The assigned printer, %1, requires the following configuration changes:"
-msgstr[0] "割り当てられたプリンター %1 には以下の構成変更が必要です:"
+msgstr[0] "割り当てられたプリンター%1には以下の構成変更が必要です:"
 
 msgctxt "@error:file_size"
 msgid "The backup exceeds the maximum file size."
@@ -4519,7 +4631,7 @@ msgstr "ビルドプレートからベースまでの高さをミリメートル
 
 msgctxt "@info:status"
 msgid "The build volume height has been reduced due to the value of the \"Print Sequence\" setting to prevent the gantry from colliding with printed models."
-msgstr "プリントシークエンス設定値により、ガントリーと造形物の衝突を避けるため印刷データの高さを低くしました。"
+msgstr "プリント順序設定により、ガントリーと造形物の衝突を避けるため印刷データの高さを低くしました。"
 
 msgctxt "@status"
 msgid "The cloud connection is currently unavailable. Please check your internet connection."
@@ -4552,6 +4664,14 @@ msgstr "現在のヒーティッドベッドの温度。"
 msgctxt "@tooltip"
 msgid "The current temperature of this hotend."
 msgstr "このホットエンドの現在の温度です。"
+
+msgctxt "@info:tooltip"
+msgid "The default folder to open when loading files."
+msgstr "ファイルを読み込む際に開く既定のフォルダー。"
+
+msgctxt "@info:tooltip"
+msgid "The default folder to open when saving files."
+msgstr "ファイルを保存する際に開く既定のフォルダー。"
 
 msgctxt "@info:tooltip"
 msgid "The depth in millimeters on the build plate"
@@ -4630,31 +4750,13 @@ msgctxt "@tooltip"
 msgid "The nozzle inserted in this extruder."
 msgstr "ノズルが入ったエクストルーダー。"
 
-msgctxt "@label"
-msgid ""
-"The pattern of the infill material of the print:\n"
-"\n"
-"For quick prints of non functional model choose line, zig zag or lightning infill.\n"
-"\n"
-"For functional part not subjected to a lot of stress we recommend grid or triangle or tri hexagon.\n"
-"\n"
-"For functional 3D prints which require high strength in multiple directions use cubic, cubic subdivision, quarter cubic, octet, and gyroid."
-msgstr ""
-"プリントのインフィル材料のパターン：\n"
-"\n"
-"非機能モデルを手早くプリントする場合は、ライン、ジグザグ、ライトニングインフィルから選択します。\n"
-"\n"
-"応力があまりかからない機能部品の場合は、グリッド、トライアングル、トライヘキサゴンを推奨します。\n"
-"\n"
-"複数の方向に高い強度を必要とする機能的な3Dプリントの場合は、キュービック、キュービックサブディビジョン、クォーターキュービック、オクテット、ジャイロイドを使用します。"
-
 msgctxt "@info:tooltip"
 msgid "The percentage of light penetrating a print with a thickness of 1 millimeter. Lowering this value increases the contrast in dark regions and decreases the contrast in light regions of the image."
 msgstr "厚さ1ミリメートルのプリントを貫通する光の割合。この値を小さくすると、画像の暗い領域ではコントラストが増し、明るい領域ではコントラストが減少します。"
 
 msgctxt "@label:label Ultimaker Marketplace is a brand name, don't translate"
 msgid "The plugin associated with the Cura project could not be found on the Ultimaker Marketplace. As the plugin may be required to slice the project it might not be possible to correctly slice the file."
-msgstr "Curaプロジェクトに関連付けられたプラグインがUltimakerマーケットプレイスで見つかりませんでした。プロジェクトをスライスするためにプラグインが必要な場合があるため、ファイルを正しくスライスできない可能性があります。"
+msgstr "Curaプロジェクトに関連付けられたプラグインがUltimakerマーケットプレイスで見つかりませんでした。プロジェクトをスライスするためにプラグインを必要とする場合があるため、ファイルを正しくスライスできない可能性があります。"
 
 msgctxt "@info:title"
 msgid "The print job was successfully submitted"
@@ -4662,7 +4764,7 @@ msgstr "プリントジョブが正常に送信されました"
 
 msgctxt "@label"
 msgid "The printer %1 is assigned, but the job contains an unknown material configuration."
-msgstr "プリンター %1 が割り当てられましたが、ジョブには不明な材料構成があります。"
+msgstr "プリンター%1が割り当てられましたが、ジョブには不明な材料構成があります。"
 
 msgctxt "@label"
 msgid "The printer at this address has not responded yet."
@@ -4674,7 +4776,7 @@ msgstr "このアドレスのプリンターは応答していません。"
 
 msgctxt "@info:status"
 msgid "The printer is inactive and cannot accept a new print job."
-msgstr "プリンターはアクティブではないため新規のプリントジョブを受け付けられません。"
+msgstr "プリンターが非アクティブのため、新規のプリントジョブを受け付けられません。"
 
 msgctxt "@info:status"
 msgid "The printer is not connected."
@@ -4699,6 +4801,14 @@ msgstr "Digital Factoryからの応答が破損しているようです。"
 msgctxt "@text:error"
 msgid "The response from Digital Factory is missing important information."
 msgstr "Digital Factoryからの応答に重要な情報がありません。"
+
+msgctxt "@info:message"
+msgid "The send-print-job process was aborted. Please try again."
+msgstr "プリントジョブ送信処理が中断されました。もう一度やり直してください。"
+
+msgctxt "@info:status"
+msgid "The source file could not be found. It may have been moved or deleted."
+msgstr "ソースファイルが見つかりませんでした。移動または削除された可能性があります。"
 
 msgctxt "@tooltip"
 msgid "The target temperature of the heated bed. The bed will heat up or cool down towards this temperature. If this is 0, the bed heating is turned off."
@@ -4766,7 +4876,7 @@ msgstr "バックアップのアップロード中にエラーが発生しまし
 
 msgctxt "@label"
 msgid "This configuration is not available because %1 is not recognized. Please visit %2 to download the correct material profile."
-msgstr "%1 が認識されていないためこの構成は利用できません。%2 から適切な材料プロファイルをダウンロードしてください。"
+msgstr "%1が認識されていないためこの構成は利用できません。%2から適切な材料プロファイルをダウンロードしてください。"
 
 msgctxt "@label"
 msgid "This configuration is not available because there is a mismatch or other problem with core-type %1. Please visit <a href='%2'>the support page</a> to check which cores this printer-type supports w.r.t. new slices."
@@ -4811,7 +4921,7 @@ msgstr "このプリンターは、プリンターのグループをホストす
 
 msgctxt "@label"
 msgid "This printer is the host for a group of %1 printers."
-msgstr "このプリンターは %1 プリンターのループのホストプリンターです。"
+msgstr "このプリンターは%1つのプリンターからなるグループのホストプリンターです。"
 
 msgctxt "@info:status Don't translate the XML tags <filename>!"
 msgid "This profile <filename>{0}</filename> contains incorrect data, could not import it."
@@ -4819,7 +4929,7 @@ msgstr "このプロファイル<filename>{0}</filename>には、正しくない
 
 msgctxt "@action:label"
 msgid "This profile uses the defaults specified by the printer, so it has no settings/overrides in the list below."
-msgstr "このプロファイルはプリンターによりデフォルトを使用、従いこのプロファイルはセッティング/書き換えが以下のリストにありません。"
+msgstr "このプロファイルはプリンターの既定値を使用するため、以下のリストには設定・更新された値はありません。"
 
 msgctxt "@label"
 msgid "This project contains materials or plugins that are currently not installed in Cura.<br/>Install the missing packages and reopen the project."
@@ -4842,21 +4952,15 @@ msgstr "この設定がアクティブなプリンターにより非表示にな
 msgctxt "@item:tooltip %1 is list of setting names"
 msgid "This setting has been hidden by the value of %1. Change the value of that setting to make this setting visible."
 msgid_plural "This setting has been hidden by the values of %1. Change the values of those settings to make this setting visible."
-msgstr[0] "この設定は%1の値により表示されていません。%1の値を変更すると表示されるようになります。"
+msgstr[0] "この設定は%1の値により表示されていません。該当の値を変更すると表示されるようになります。"
 
 msgctxt "@label"
 msgid "This setting is always shared between all extruders. Changing it here will change the value for all extruders."
-msgstr "この設定は常に全てのエクストルーダーに共有されています。ここですべてのエクストルーダーの数値を変更できます。"
+msgstr "この設定は常に全てのエクストルーダーに共有されています。ここで値を変更すると、全てのエクストルーダーに適用されます。"
 
 msgctxt "@label"
-msgid ""
-"This setting is normally calculated, but it currently has an absolute value set.\n"
-"\n"
-"Click to restore the calculated value."
-msgstr ""
-"この設定は通常の場合計算されますが、現状は絶対値に固定されています。\n"
-"\n"
-"クリックすると計算された値に戻します。"
+ msgid "This setting is normally calculated, but it currently has an absolute value set.<br/><br/>Click to restore the calculated value."
+msgstr "この設定は通常の場合計算されますが、現状は絶対値に固定されています。<br/><br/>クリックすると計算された値に戻します。"
 
 msgctxt "@label"
 msgid "This setting is not used because all the settings that it influences are overridden."
@@ -4900,7 +5004,7 @@ msgstr "プリントの成功率を上げるために、ビルドプレートを
 
 msgctxt "@label"
 msgid "To print directly to your printer over the network, please make sure your printer is connected to the network using a network cable or by connecting your printer to your WIFI network. If you don't connect Cura with your printer, you can still use a USB drive to transfer g-code files to your printer."
-msgstr "印刷ジョブをネットワーク上のプリンターに直接送信するため、ネットワークケーブルを使用してプリンターを確実にネットワークに接続するか、プリンターがWiFiネットワークに接続されていることを確認してください。Curaをプリンターに接続していない場合でも、USBドライブを使用してg-codeファイルをプリンターに転送できます。"
+msgstr "ネットワーク上のプリンターから直接印刷するため、ネットワークケーブルを使用してプリンターを確実にネットワークに接続するか、プリンターがWiFiネットワークに接続されていることを確認してください。Curaをプリンターに接続していない場合でも、USBドライブを使用してg-codeファイルをプリンターに転送できます。"
 
 msgctxt "@message {printer_name} is replaced with the name of the printer"
 msgid "To remove {printer_name} permanently, visit {digital_factory_link}"
@@ -4912,7 +5016,11 @@ msgstr "全画面表示切替"
 
 msgctxt "@label"
 msgid "Top / Bottom"
-msgstr "トップ/ボトム"
+msgstr "トップ・ボトム"
+
+msgctxt "@label"
+msgid "Top / Bottom - Bridging"
+msgstr "トップ・ボトム - ブリッジ"
 
 msgctxt "@action:inmenu menubar:view"
 msgid "Top View"
@@ -5104,7 +5212,7 @@ msgstr "新しいサインインプロセスを開始できません。別のサ
 
 msgctxt "@info:error"
 msgid "Unable to write to file: {0}"
-msgstr "ファイルに書き込めません:{0}"
+msgstr "ファイルに書き込めません: {0}"
 
 msgctxt "@label:status"
 msgid "Unavailable"
@@ -5115,8 +5223,8 @@ msgid "Unavailable printer"
 msgstr "利用できないプリンター"
 
 msgctxt "@action:button"
-msgid "Undo Stroke"
-msgstr "描画を元に戻す"
+msgid "Undo Stroke (Ctrl+L)"
+msgstr "描画を元に戻す (Ctrl+L)"
 
 msgctxt "@action:inmenu menubar:edit"
 msgid "Ungroup Models"
@@ -5136,7 +5244,7 @@ msgstr "Universal Cura Project"
 
 msgctxt "@action:description Don't translate 'Universal Cura Project'"
 msgid "Universal Cura Project files can be printed on different 3D printers while retaining positional data and selected settings. When exported, all models present on the build plate will be included along with their current position, orientation, and scale. You can also select which per-extruder or per-model settings should be included to ensure proper printing."
-msgstr "Universal Cura Projectファイルは座標情報と選択した設定を保持し、さまざまな3Dプリンターで印刷できます。エクスポートすると、ビルドプレート上に存在するすべてのモデルに、現在の位置、方向、拡大率が含まれます。適切な印刷を保証するために、エクストルーダーごとまたはモデルごとにどの設定を含めるかを選択できます。"
+msgstr "Universal Cura Projectファイルは座標情報と選択した設定を保持し、さまざまな3Dプリンターで印刷できます。エクスポートすると、現在の位置、方向、拡大率とともにビルドプレート上に存在するすべてのモデルが含まれます。適切な印刷を保証するために、エクストルーダーごとまたはモデルごとにどの設定を含めるかを選択できます。"
 
 msgctxt "@label"
 msgid "Unknown"
@@ -5194,13 +5302,29 @@ msgctxt "@title"
 msgid "Update Firmware"
 msgstr "ファームウェアアップデート"
 
+msgctxt "@button"
+msgid "Update all"
+msgstr "全てアップデート"
+
+msgctxt "@label"
+msgid "Update all the Materials: %1 materials have a new version available."
+msgstr "全ての材料をアップデート: %1種の材料に新しいバージョンがあります。"
+
+msgctxt "@label"
+msgid "Update all the Plugins: %1 plugins have a new version available."
+msgstr "全てのプラグインをアップデート: %1個のプラグインに新しいバージョンがあります。"
+
+msgctxt "@label"
+msgid "Update all the packages: %1 packages have a new version available."
+msgstr "全てのパッケージをアップデート: %1個のパッケージに新しいバージョンがあります。"
+
 msgctxt "@action:ComboBox Update/override existing profile"
 msgid "Update existing"
 msgstr "既存を更新する"
 
 msgctxt "@action:tooltip"
 msgid "Update profile with current settings/overrides"
-msgstr "プロファイルを現在の設定で更新/上書きする"
+msgstr "プロファイルを現在の設定で更新・上書きする"
 
 msgctxt "@action:button"
 msgid "Update profile."
@@ -5224,19 +5348,19 @@ msgstr "更新中..."
 
 msgctxt "description"
 msgid "Upgrades configurations from Cura 2.1 to Cura 2.2."
-msgstr "Cura 2.1 からCura 2.2に構成をアップグレードします。"
+msgstr "Cura 2.1からCura 2.2に構成をアップグレードします。"
 
 msgctxt "description"
 msgid "Upgrades configurations from Cura 2.2 to Cura 2.4."
-msgstr "Cura 2.2 からCura 2.4に構成をアップグレードします。"
+msgstr "Cura 2.2からCura 2.4に構成をアップグレードします。"
 
 msgctxt "description"
 msgid "Upgrades configurations from Cura 2.5 to Cura 2.6."
-msgstr "Cura 2.5 からCura 2.6に構成をアップグレードします。"
+msgstr "Cura 2.5からCura 2.6に構成をアップグレードします。"
 
 msgctxt "description"
 msgid "Upgrades configurations from Cura 2.6 to Cura 2.7."
-msgstr "Cura 2.6 からCura 2.7に構成をアップグレードします。"
+msgstr "Cura 2.6からCura 2.7に構成をアップグレードします。"
 
 msgctxt "description"
 msgid "Upgrades configurations from Cura 2.7 to Cura 3.0."
@@ -5256,7 +5380,7 @@ msgstr "Cura 3.3からCura 3.4に構成をアップグレードします。"
 
 msgctxt "description"
 msgid "Upgrades configurations from Cura 3.4 to Cura 3.5."
-msgstr "Cura 3.4 から Cura 3.5 に構成をアップグレードします。"
+msgstr "Cura 3.4からCura 3.5に構成をアップグレードします。"
 
 msgctxt "description"
 msgid "Upgrades configurations from Cura 3.5 to Cura 4.0."
@@ -5264,7 +5388,7 @@ msgstr "Cura 3.5からCura 4.0に構成をアップグレードします。"
 
 msgctxt "description"
 msgid "Upgrades configurations from Cura 4.0 to Cura 4.1."
-msgstr "Cura 4.0 から Cura 4.1 に構成をアップグレードします。"
+msgstr "Cura 4.0からCura 4.1に構成をアップグレードします。"
 
 msgctxt "description"
 msgid "Upgrades configurations from Cura 4.1 to Cura 4.2."
@@ -5315,6 +5439,14 @@ msgid "Upgrades configurations from Cura 4.9 to Cura 4.10."
 msgstr "Cura 4.9からCura 4.10に構成をアップグレードします。"
 
 msgctxt "description"
+msgid "Upgrades configurations from Cura 5.11 to Cura 5.12"
+msgstr "Cura 5.11からCura5.12に構成をアップグレードします"
+
+msgctxt "description"
+msgid "Upgrades configurations from Cura 5.12 to Cura 5.13"
+msgstr "Cura 5.12からCura 5.13に構成をアップグレードします。"
+
+msgctxt "description"
 msgid "Upgrades configurations from Cura 5.2 to Cura 5.3."
 msgstr "Cura 5.2からCura 5.3に構成をアップグレードします。"
 
@@ -5332,7 +5464,7 @@ msgstr "Cura 5.6からCura 5.7に構成をアップグレードします。"
 
 msgctxt "description"
 msgid "Upgrades configurations from Cura 5.8 to Cura 5.9."
-msgstr "Cura 5.8から Cura 5.9に構成をアップグレードします。"
+msgstr "Cura 5.8からCura 5.9に構成をアップグレードします。"
 
 msgctxt "description"
 msgid "Upgrades configurations from Cura 5.9 to Cura 5.10"
@@ -5348,7 +5480,7 @@ msgstr "プリントジョブをプリンターにアップロードしていま
 
 msgctxt "@info:backup_status"
 msgid "Uploading your backup..."
-msgstr "バックアップをアップロードしています..."
+msgstr "バックアップをアップロード中..."
 
 msgctxt "@option:check"
 msgid "Use a single instance of Cura (* restart required)"
@@ -5368,11 +5500,11 @@ msgstr "値"
 
 msgctxt "name"
 msgid "Version Upgrade 2.1 to 2.2"
-msgstr "バージョン2.1 から2.2へのアップグレード"
+msgstr "バージョン2.1から2.2へのアップグレード"
 
 msgctxt "name"
 msgid "Version Upgrade 2.2 to 2.4"
-msgstr "バージョン2.2 から2.4へのアップグレード"
+msgstr "バージョン2.2から2.4へのアップグレード"
 
 msgctxt "name"
 msgid "Version Upgrade 2.5 to 2.6"
@@ -5400,19 +5532,19 @@ msgstr "バージョン3.3から3.4へのアップグレード"
 
 msgctxt "name"
 msgid "Version Upgrade 3.4 to 3.5"
-msgstr "バージョン3.4 から 3.5へのアップグレード"
+msgstr "バージョン3.4から3.5へのアップグレード"
 
 msgctxt "name"
 msgid "Version Upgrade 3.5 to 4.0"
-msgstr "バージョン3.5 から 4.0へのアップグレード"
+msgstr "バージョン3.5から4.0へのアップグレード"
 
 msgctxt "name"
 msgid "Version Upgrade 4.0 to 4.1"
-msgstr "バージョン4.0 から 4.1 へのアップグレード"
+msgstr "バージョン4.0から4.1へのアップグレード"
 
 msgctxt "name"
 msgid "Version Upgrade 4.1 to 4.2"
-msgstr "バージョン4.0 から 4.1 へのアップグレード"
+msgstr "バージョン4.0から4.1へのアップグレード"
 
 msgctxt "name"
 msgid "Version Upgrade 4.11 to 4.12"
@@ -5457,6 +5589,14 @@ msgstr "バージョン4.8から4.9へのアップグレード"
 msgctxt "name"
 msgid "Version Upgrade 4.9 to 4.10"
 msgstr "バージョン4.9から4.10へのアップグレード"
+
+msgctxt "name"
+msgid "Version Upgrade 5.11 to 5.12"
+msgstr "バージョン5.11から5.12へのアップグレード"
+
+msgctxt "name"
+msgid "Version Upgrade 5.12 to 5.13"
+msgstr "バージョン5.12から5.13へのアップグレード"
 
 msgctxt "name"
 msgid "Version Upgrade 5.2 to 5.3"
@@ -5536,7 +5676,7 @@ msgstr "警告"
 
 msgctxt "@info:status"
 msgid "Warning: The profile is not visible because its quality type '{0}' is not available for the current configuration. Switch to a material/nozzle combination that can use this quality type."
-msgstr "警告：現在の構成ではクオリティータイプ「{0}」を使用できないため、プロファイルは表示されません。このクオリティータイプを使用できる材料/ノズルの組み合わせに切り替えてください。"
+msgstr "警告：現在の構成ではクオリティータイプ「{0}」を使用できないため、プロファイルは表示されません。このクオリティータイプを使用できる材料・ノズルの組み合わせに切り替えてください。"
 
 msgctxt "@text:window"
 msgid "We have found one or more G-Code files within the files you have selected. You can only open one G-Code file at a time. If you want to open a G-Code file, please just select only one."
@@ -5585,6 +5725,10 @@ msgstr "アップデートを確認する際に、安定版とベータ版の両
 msgctxt "@info:tooltip"
 msgid "When checking for updates, only check for stable releases."
 msgstr "アップデートを確認する際に、安定版リリースのみを確認します。"
+
+msgctxt "@info:tooltip"
+msgid "When enabled, file open and save dialogs will always start at the specified locations below. When disabled, dialogs remember the last folder you navigated to."
+msgstr "有効にすると、ファイルの読み込みや保存のダイアログは常に下記に指定された場所が表示されます。無効にすると、ダイアログは最後に開いたフォルダーを記憶します。"
 
 msgctxt "@info:tooltip"
 msgid "When you have made changes to a profile and switched to a different one, a dialog will be shown asking whether you want to keep your modifications or not, or you can choose a default behaviour and never show that dialog again."
@@ -5695,11 +5839,11 @@ msgstr "パッケージをインストールするにはライセンスに同意
 
 msgctxt "@info:generic"
 msgid "You need to quit and restart {} before changes have effect."
-msgstr "変更を有効にするために{}を終了して再起動する必要があります。"
+msgstr "変更を有効にするため、{}を終了して再起動する必要があります。"
 
 msgctxt "@dialog:info"
 msgid "You will need to restart Cura before your backup is restored. Do you want to close Cura now?"
-msgstr "バックアップをリストアする前に Curaを再起動する必要があります。今すぐCuraを閉じますか？"
+msgstr "バックアップをリストアする前にCuraを再起動する必要があります。今すぐCuraを終了しますか？"
 
 msgctxt "@info:status"
 msgid "You will receive a confirmation via email when the print job is approved"
@@ -5793,6 +5937,18 @@ msgstr "{}プラグインのダウンロードに失敗しました"
 #~ msgid "*You will need to restart the application for these changes to have effect."
 #~ msgstr "*これらの変更を有効にするには、アプリケーションを再起動する必要があります。"
 
+#~ msgctxt "@info:status"
+#~ msgid ""
+#~ "<p>One or more 3D models may not print optimally due to the model size and material configuration:</p>\n"
+#~ "<p>{model_names}</p>\n"
+#~ "<p>Find out how to ensure the best possible print quality and reliability.</p>\n"
+#~ "<p><a href=\"https://support.ultimaker.com/s/article/1667337573434\">View print quality guide</a></p>"
+#~ msgstr ""
+#~ "<p>モデルのサイズおよび材料の構成により、いくつかの3Dモデルの印刷は最適化されません。:</p>\n"
+#~ "<p>{model_names}</p>\n"
+#~ "<p>可能な限り最高の品質と確実な印刷を実現する方法をご覧ください。</p>\n"
+#~ "<p><a href=\"https://support.ultimaker.com/s/article/1667337573434\">印字品質ガイドを見る</a></p>"
+
 #~ msgctxt "@option:check"
 #~ msgid "Add icon to system tray *"
 #~ msgstr "システムトレイにアイコンを追加 *"
@@ -5833,6 +5989,10 @@ msgstr "{}プラグインのダウンロードに失敗しました"
 #~ msgid "Dependency and package manager"
 #~ msgstr "パッケージ管理システム"
 
+#~ msgctxt "@action:menu"
+#~ msgid "Don't show this setting"
+#~ msgstr "この設定を表示しない"
+
 #~ msgctxt "@option:check"
 #~ msgid "Flip model's toolhandle Y axis (restart required)"
 #~ msgstr "モデルツールハンドルのY軸を反転（再起動が必要）"
@@ -5865,6 +6025,14 @@ msgstr "{}プラグインのダウンロードに失敗しました"
 #~ msgid "Graphical user interface"
 #~ msgstr "グラフィックユーザーインターフェイス"
 
+#~ msgctxt "@action:menu"
+#~ msgid "Hide this setting"
+#~ msgstr "この設定を非表示にする"
+
+#~ msgctxt "@label"
+#~ msgid "Inner Wall"
+#~ msgstr "インナーウォール"
+
 #~ msgctxt "@label Description for application component"
 #~ msgid "Interprocess communication library"
 #~ msgstr "インタープロセスコミュニケーションライブラリー"
@@ -5872,6 +6040,10 @@ msgstr "{}プラグインのダウンロードに失敗しました"
 #~ msgctxt "@label Description for application dependency"
 #~ msgid "JSON parser"
 #~ msgstr "JSON解析"
+
+#~ msgctxt "@action:menu"
+#~ msgid "Keep this setting visible"
+#~ msgstr "常に見えるように設定する"
 
 #~ msgctxt "@label Description for development tool"
 #~ msgid "Linux cross-distribution application deployment"
@@ -5908,6 +6080,10 @@ msgstr "{}プラグインのダウンロードに失敗しました"
 #~ msgctxt "@label Description for application component"
 #~ msgid "Python bindings for libnest2d"
 #~ msgstr "libnest2dのPythonバインディング"
+
+#~ msgctxt "@action:button"
+#~ msgid "Redo Stroke"
+#~ msgstr "描画のやり直し"
 
 #~ msgctxt "@label Description for application dependency"
 #~ msgid "Root Certificates for validating SSL trustworthiness"
@@ -5957,6 +6133,24 @@ msgstr "{}プラグインのダウンロードに失敗しました"
 #~ msgid "Support library for system keyring access"
 #~ msgstr "システムキーリングアクセス用サポートライブラリー"
 
+#~ msgctxt "@label"
+#~ msgid ""
+#~ "The pattern of the infill material of the print:\n"
+#~ "\n"
+#~ "For quick prints of non functional model choose line, zig zag or lightning infill.\n"
+#~ "\n"
+#~ "For functional part not subjected to a lot of stress we recommend grid or triangle or tri hexagon.\n"
+#~ "\n"
+#~ "For functional 3D prints which require high strength in multiple directions use cubic, cubic subdivision, quarter cubic, octet, and gyroid."
+#~ msgstr ""
+#~ "プリントのインフィル材料のパターン：\n"
+#~ "\n"
+#~ "非機能モデルを手早くプリントする場合は、ライン、ジグザグ、ライトニングインフィルから選択します。\n"
+#~ "\n"
+#~ "応力があまりかからない機能部品の場合は、グリッド、トライアングル、トライヘキサゴンを推奨します。\n"
+#~ "\n"
+#~ "複数の方向に高い強度を必要とする機能的な3Dプリントの場合は、キュービック、キュービックサブディビジョン、クォーターキュービック、オクテット、ジャイロイドを使用します。"
+
 #~ msgctxt "@label: Please keep the asterix, it's to indicate that a restart is needed."
 #~ msgid "Theme*:"
 #~ msgstr "テーマ*："
@@ -5968,6 +6162,10 @@ msgstr "{}プラグインのダウンロードに失敗しました"
 #~ msgctxt "@info:status"
 #~ msgid "Unable to slice because there are objects associated with disabled Extruder %s."
 #~ msgstr "無効なエクストルーダー %s に関連付けられている造形物があるため、スライスできません。"
+
+#~ msgctxt "@action:button"
+#~ msgid "Undo Stroke"
+#~ msgstr "描画を元に戻す"
 
 #~ msgctxt "@label Description for development tool"
 #~ msgid "Universal build system configuration"

@@ -11,6 +11,8 @@ import Cura 1.1 as Cura
 
 UM.Dialog
 {
+    property var manager
+
     id: workspaceDialog
     title: manager.isUcp? catalog.i18nc("@title:window Don't translate 'Universal Cura Project'", "Open Universal Cura Project (UCP)"): catalog.i18nc("@title:window", "Open Project")
 
@@ -65,7 +67,7 @@ UM.Dialog
         {
             id: dialogSummaryItem
             width: parent.width
-            height: parent.height
+            height: parent.height - (missingPackagesWarning.visible ? missingPackagesWarning.height : 0)
 
             clip: true
 
@@ -75,6 +77,9 @@ UM.Dialog
             ListModel
             {
                 id: resolveStrategiesModel
+
+                signal initialized()
+
                 // Instead of directly adding the list elements, we add them afterwards.
                 // This is because it's impossible to use setting function results to be bound to listElement properties directly.
                 // See http://stackoverflow.com/questions/7659442/listelement-fields-as-properties
@@ -82,6 +87,8 @@ UM.Dialog
                 {
                     append({"key": "override", "label": catalog.i18nc("@action:ComboBox Update/override existing profile", "Update existing")});
                     append({"key": "new", "label": catalog.i18nc("@action:ComboBox Save settings in a new profile", "Create new")});
+
+                    initialized();
                 }
             }
 
@@ -120,7 +127,7 @@ UM.Dialog
 
                     comboboxTitle: catalog.i18nc("@action:label", "Open With")
                     comboboxTooltipText: catalog.i18nc("@info:tooltip", "Printer settings will be updated to match the settings saved with the project.")
-                    comboboxVisible: workspaceDialog.visible && manager.updatableMachinesModel.count > 1
+                    comboboxVisible: workspaceDialog.visible && (manager.isUcp ? manager.updatableMachinesModel.count >= 1 : manager.updatableMachinesModel.count > 1)
                     combobox: Cura.MachineSelector
                     {
                         id: machineSelector
@@ -248,10 +255,13 @@ UM.Dialog
                             radius: UM.Theme.getSize("default_radius").width
                         }
 
-                        // This is a hack. This will trigger onCurrentIndexChanged and set the index when this component in loaded
-                        currentIndex:
-                        {
-                            currentIndex = 0
+                         Connections
+                         {
+                            target: resolveStrategiesModel
+                            function onInitialized()
+                            {
+                                currentIndex = 0;
+                            }
                         }
 
                         onCurrentIndexChanged:
@@ -343,10 +353,13 @@ UM.Dialog
                             radius: UM.Theme.getSize("default_radius").width
                         }
 
-                        // This is a hack. This will trigger onCurrentIndexChanged and set the index when this component in loaded
-                        currentIndex:
-                        {
-                            currentIndex = 0
+                        Connections
+                         {
+                            target: resolveStrategiesModel
+                            function onInitialized()
+                            {
+                                currentIndex = 0;
+                            }
                         }
 
                         onCurrentIndexChanged:
@@ -406,59 +419,44 @@ UM.Dialog
                 }
             }
         }
-    }
 
-    property bool warning: manager.missingPackages.length > 0
-
-    footerComponent: Rectangle
-    {
-        color: warning ? UM.Theme.getColor("warning") : "transparent"
-        anchors.bottom: parent.bottom
-        width: parent.width
-        height: childrenRect.height + (warning ? 2 * workspaceDialog.margin : workspaceDialog.margin)
-
-        Column
+        Rectangle
         {
-            height: childrenRect.height
-            spacing: workspaceDialog.margin
-
-            anchors.leftMargin: workspaceDialog.margin
-            anchors.rightMargin: workspaceDialog.margin
-            anchors.bottomMargin: workspaceDialog.margin
-            anchors.topMargin: warning ? workspaceDialog.margin : 0
-
+            id: missingPackagesWarning
             anchors.left: parent.left
             anchors.right: parent.right
-            anchors.top: parent.top
+            anchors.bottom: parent.bottom
+            height: warningRow.height + 2 * workspaceDialog.margin
+            color: UM.Theme.getColor("warning")
+            visible: workspaceDialog.warning
 
             RowLayout
             {
                 id: warningRow
-                height: childrenRect.height
-                visible: warning
+                anchors.left: parent.left
+                anchors.right: parent.right
+                anchors.verticalCenter: parent.verticalCenter
+                anchors.leftMargin: workspaceDialog.margin
+                anchors.rightMargin: workspaceDialog.margin
                 spacing: workspaceDialog.margin
+
                 UM.ColorImage
                 {
-                    width: UM.Theme.getSize("extruder_icon").width
-                    height: UM.Theme.getSize("extruder_icon").height
+                    Layout.preferredWidth: UM.Theme.getSize("extruder_icon").width
+                    Layout.preferredHeight: UM.Theme.getSize("extruder_icon").height
                     source: UM.Theme.getIcon("Warning")
                 }
 
                 UM.Label
                 {
-                    id: warningText
+                    Layout.fillWidth: true
                     text: catalog.i18nc("@label", "This project contains materials or plugins that are currently not installed in Cura.<br/>Install the missing packages and reopen the project.")
                 }
             }
-
-            Loader
-            {
-                width: parent.width
-                height: childrenRect.height
-                sourceComponent: buttonRow
-            }
         }
     }
+
+    property bool warning: manager.missingPackages.length > 0
 
     buttonSpacing: UM.Theme.getSize("wide_margin").width
 
